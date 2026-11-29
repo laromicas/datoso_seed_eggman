@@ -1,46 +1,47 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
 # Datoso Seed Eggman
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the DATs curated by Eggman for arcade, computer and console collections.
 
-Datoso base is a scaffold for new plugins for datoso.
+## What it fetches
+
+The GitHub release assets of:
+
+- [Eggmansworld/Datfiles](https://github.com/Eggmansworld/Datfiles): eXo, GoodTools, High Voltage SID Collection,
+  C64/VIC20 tape archives, Laserdisc, Project EGG, Touhou, Sega ALL.Net and more.
+- [Eggmansworld/TeknoParrot](https://github.com/Eggmansworld/TeknoParrot): the TeknoParrot Collection.
+- [Eggmansworld/Fruit_Machines-The-Private-Collection](https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection):
+  Fruit Machines, The Private Collection, Eggman's own collection (its `!README`, `Extras` and `Games` go to
+  `Arcade/Fruit/EggmanPrivate/`, processed like TeknoParrot).
+- [Eggmansworld/Eggmans-Arcade-Repository](https://github.com/Eggmansworld/Eggmans-Arcade-Repository).
+
+Fetching is incremental: assets already in the seed's `backup/` folder are not downloaded again (delete it to force a
+full download). GitHub limits unauthenticated API calls to 60 per hour.
+
+`--process` currently organizes the **TeknoParrot**, **Fruit Machines (The Private Collection)**, **Linux Loader** and
+**Sega ALL.Net** DATs (into
+`Arcade/TeknoParrot/…`, `Arcade/Sega/Lindbergh/LinuxLoader/…`); the other collections are downloaded but not processed yet.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Use pip (a virtual environment is recommended):
 
-Use pip (recommended to use a virtual environment):
-
-``` bash
-# Install datoso base (doesn't do much without real plugins)
-pip install datoso_seed_eggman
-
+```bash
+pip install datoso-seed-eggman
+pip install "datoso[eggman]"   # same, through datoso's extras (also in "datoso[all]")
 ```
 
 ## Usage
 
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
-
-
-## Developing a seed
-
-Clone this repository and execute init.sh
-``` bash
-$ git clone https://github.com/laromicas/datoso_seed_eggman
-
-$ cd datoso_seed_eggman
-$ ./init.sh [new_name]   #e.g. ./init.sh newnointro
-
+```bash
+datoso eggman --fetch --process   # or -f -p
+datoso eggman -h                  # every option
 ```
-This creates a new folder with the name `datoso_seed_newnointro` with a scaffold to begin.
 
-## TODO
-
--   Tests
+See [Datoso](https://github.com/laromicas/datoso) for configuration and the other commands.
 
 ## Contributing
 

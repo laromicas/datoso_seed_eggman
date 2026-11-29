@@ -18,6 +18,7 @@ class GithubDatRelease:
 
     tag: str
     zip_links: list
+    folder: str | None = None  # extract into dats/<tag>/<folder> (a zip without its own top folder)
 
     @staticmethod
     def from_release(release: dict) -> GithubDatRelease:
@@ -27,13 +28,13 @@ class GithubDatRelease:
         return GithubDatRelease(tag=tag, zip_links=zip_links)
 
     @staticmethod
-    def from_repo(tag: str, release_url: str) -> GithubDatRelease:
-        """Create an EggmanRelease from a release."""
+    def from_repo(tag: str, release_url: str, folder: str | None = None) -> GithubDatRelease:
+        """Create an EggmanRelease from a repository's latest release."""
         response = urllib.request.urlopen(release_url) #noqa: S310
         release = json.loads(response.read())
 
         zip_links = [asset['browser_download_url'] for asset in release['assets']]
-        return GithubDatRelease(tag=tag, zip_links=zip_links)
+        return GithubDatRelease(tag=tag, zip_links=zip_links, folder=folder)
 
     def file_from_link(self, link: str) -> str:
         """Return file name from link."""
