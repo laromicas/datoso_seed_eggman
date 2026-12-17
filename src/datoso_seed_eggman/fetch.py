@@ -13,6 +13,7 @@ from datoso.helpers.file_utils import copy_path, move_path
 
 from datoso_seed_eggman import __prefix__
 from datoso_seed_eggman.classes import GithubDatRelease
+from datoso_seed_eggman.dats import FRUIT_MACHINES
 
 folder_helper = Folders(seed=__prefix__)
 
@@ -21,10 +22,10 @@ def unzip_downloaded_files(release: GithubDatRelease) -> None:
     files = [release.file_from_link(link) for link in release.filtered_links() if link.endswith('.zip')]
     for file in files:
         if Path.exists(folder_helper.dats / file):
-            if not Path.exists(folder_helper.dats / release.tag):
-                Path(folder_helper.dats / release.tag).mkdir(parents=True, exist_ok=True)
+            target = folder_helper.dats / release.tag / (release.folder or '')
+            target.mkdir(parents=True, exist_ok=True)
             with ZipFile(folder_helper.dats / file) as zip_file:
-                extract_dats_and_texts(zip_file, folder_helper.dats / release.tag, folder_helper.dats)
+                extract_dats_and_texts(zip_file, target, folder_helper.dats)
 
 
 def extract_dats_and_texts(zip_file: ZipFile, dat_folder: Path, text_folder: Path) -> None:
@@ -71,15 +72,18 @@ def fetch() -> None:
     """Fetch and download DAT files."""
     #Get all releases
     releases_url = 'https://api.github.com/repos/Eggmansworld/Datfiles/releases?per_page=100'
-    repo_releases = {
-        'teknoparrot': 'https://api.github.com/repos/Eggmansworld/TeknoParrot/releases/latest',
-        'eggmans-arcade-repository': 'https://api.github.com/repos/Eggmansworld/Eggmans-Arcade-Repository/releases/latest',
+    repo_releases = {  # tag: (latest release URL, folder to extract into, for zips without a top folder)
+        'teknoparrot': ('https://api.github.com/repos/Eggmansworld/TeknoParrot/releases/latest', None),
+        'eggmans-arcade-repository': (
+            'https://api.github.com/repos/Eggmansworld/Eggmans-Arcade-Repository/releases/latest', None),
+        'fruitmachines': ('https://api.github.com/repos/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/latest',
+                          FRUIT_MACHINES),
     }
     response = urllib.request.urlopen(releases_url)
     releases = json.loads(response.read())
     all_releases = [GithubDatRelease.from_release(release) for release in releases]
-    for tag, release in repo_releases.items():
-        all_releases.append(GithubDatRelease.from_repo(tag, release))
+    for tag, (release, folder) in repo_releases.items():
+        all_releases.append(GithubDatRelease.from_repo(tag, release, folder))
 
     list_of_links = [release.filtered_links() for release in all_releases if len(release.filtered_links()) > 0]
     link_list = [item for sublist in list_of_links for item in sublist]
