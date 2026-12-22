@@ -1,0 +1,16 @@
+██████████████████████████████████████████████████████████████████████████████
+
+        ░█▀▀▄░▒█▀▀▄░▒█▀▀▄░█▀▀▄░▒█▀▀▄░▒█▀▀▀░░░▒█▀▀▄░▒█▀▀▀░▒█▀▀█░▒█▀▀▀█
+        ▒█▄▄█░▒█▄▄▀░▒█░░░▒█▄▄█░▒█░▒█░▒█▀▀▀░░░▒█▄▄▀░▒█▀▀▀░▒█▄▄█░▒█░░▒█
+        ▒█░▒█░▒█░▒█░▒█▄▄▀▒█░▒█░▒█▄▄█░▒█▄▄▄░░░▒█░▒█░▒█▄▄▄░▒█░░░░▒█▄▄▄█
+   
+           ░▒█▀▀▄░▒█░▒█░█▀▀▄░▒█▄░▒█░▒█▀▀█░▒█▀▀▀░▒█░░░░▒█▀▀▀█░▒█▀▀█
+           ░▒█░░░░▒█▀▀█▒█▄▄█░▒█▒█▒█░▒█░▄▄░▒█▀▀▀░▒█░░░░▒█░░▒█░▒█░▄▄
+           ░▒█▄▄▀░▒█░▒█▒█░▒█░▒█░░▀█░▒█▄▄▀░▒█▄▄▄░▒█▄▄█░▒█▄▄▄█░▒█▄▄▀
+          https://github.com/Eggmansworld/Eggmans-Arcade-Repository
+
+██████████████████████████████████████████████████████████████████████████████
+2026-12-07 ======================================================
+- Lots of new additions to many of the core categories, mostly revision/updates to existing games.
+- As the flood of AI generated standalones continues, I'm ensuring anything added to the repo is tagged appropriately and also being selective in what is added (quality vs. quantity)
+- I'm not blindly going down the p
