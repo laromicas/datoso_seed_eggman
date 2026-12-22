@@ -1,0 +1,38 @@
+# 🕹️ TeknoParrot Collection
+
+*Curated by Eggman.*
+
+This is a copy of the README located at https://github.com/Eggmansworld/TeknoParrot.  
+If you have difficulty reading this with the included markdowns, please visit the github to view it in HTML. Thanks!
+
+------
+
+Welcome to the mega-mighty **TeknoParrot Collection** — a cleaned, organized, collector-focused RomVault set built around the TeknoParrot ecosystem. This project exists to take arcade game dumps and turn them into something more consistent, more manageable, and a lot less irritating to maintain and utilize.
+
+# **[🌐 View the TP Game Notes page](https://eggmansworld.github.io/TeknoParrot/)**
+Various game notes written by me during testing.  Some feel like short stories.
+
+<img width="1536" height="1024" alt="TeknoParrot Collection1" src="https://github.com/user-attachments/assets/fe8ef080-5b1e-4b05-8ebf-658ac22a265a" />
+
+## Table of Contents
+
+- [What Is TeknoParrot?](#what-is-teknoparrot)
+- [Project Overview](#project-overview)
+- [What This Collection Is Trying to Do](#what-this-collection-is-trying-to-do)
+- [Why There Are Two DATs](#why-there-are-two-dats)
+- [Why RomVault Only?](#why-romvault-only)
+- [Eggman's TeknoParrot Game Notes](#eggman-tp-game-notes)
+- [About TPUI's ROM Scanner](#about-tpuis-rom-scanner)
+- [How to Store Your Games](#how-to-store-your-games)
+- [Rebuilding Tips for Nested ZIPs](#rebuilding-tips-for-nested-zips)
+- [Antivirus False Positives](#antivirus-false-positives)
+- [Why Other Versions May Be Missing](#why-other-versions-may-be-missing)
+- [Game Not Working?](#game-not-working)
+- [Intel, AMD, or NVIDIA?](#intel-amd-or-nvidia)
+- [BepInEx and Other Modding Frameworks](#bepinex-and-other-modding-frameworks)
+- [FPS Frame Limiting](#fps-frame-limiting)
+- [Why Some Games Need Admin Mode](#why-some-games-need-admin-mode)
+- [Testing and Cleaning Standards](#testing-and-cleaning-standards)
+- [File Naming Standard](#file-naming-standard)
+- [Additional Resources](#additional-resources)
+- [Where to

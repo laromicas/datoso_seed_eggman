@@ -1,0 +1,23 @@
+
+░▀▀█▀▀░▒█▀▀▀░▒█░▄▀░▒█▄░▒█░▒█▀▀▀█░▒█▀▀█░█▀▀▄░▒█▀▀▄░▒█▀▀▄░▒█▀▀▀█░▀▀█▀▀
+░░▒█░░░▒█▀▀▀░▒█▀▄░░▒█▒█▒█░▒█░░▒█░▒█▄▄█▒█▄▄█░▒█▄▄▀░▒█▄▄▀░▒█░░▒█░░▒█░░
+░░▒█░░░▒█▄▄▄░▒█░▒█░▒█░░▀█░▒█▄▄▄█░▒█░░░▒█░▒█░▒█░▒█░▒█░▒█░▒█▄▄▄█░░▒█░░
+
+   ░▒█▀▀▄░▒█▀▀▀█░▒█░░░░▒█░░░░▒█▀▀▀░▒█▀▀▄░▀▀█▀▀░▀█▀░▒█▀▀▀█░▒█▄░▒█
+   ░▒█░░░░▒█░░▒█░▒█░░░░▒█░░░░▒█▀▀▀░▒█░░░░░▒█░░░▒█░░▒█░░▒█░▒█▒█▒█
+   ░▒█▄▄▀░▒█▄▄▄█░▒█▄▄█░▒█▄▄█░▒█▄▄▄░▒█▄▄▀░░▒█░░░▄█▄░▒█▄▄▄█░▒█░░▀█
+   
+      ░▒█▀▀▄░▒█░▒█░█▀▀▄░▒█▄░▒█░▒█▀▀█░▒█▀▀▀░▒█░░░░▒█▀▀▀█░▒█▀▀█
+      ░▒█░░░░▒█▀▀█▒█▄▄█░▒█▒█▒█░▒█░▄▄░▒█▀▀▀░▒█░░░░▒█░░▒█░▒█░▄▄
+      ░▒█▄▄▀░▒█░▒█▒█░▒█░▒█░░▀█░▒█▄▄▀░▒█▄▄▄░▒█▄▄█░▒█▄▄▄█░▒█▄▄▀
+	  
+The most current TP dat and readme files:
+https://github.com/Eggmansworld/TeknoParrot
+
+TeknoParrot Collection Game Notes & Compatibility Reference:
+https://eggmansworld.github.io/TeknoParrot
+
+Incredible Technologies Super Easy Universal Setup Guide:
+https://github.com/Eggmansworld/tp-it-guides
+
+Eggman's Arcade Repository:

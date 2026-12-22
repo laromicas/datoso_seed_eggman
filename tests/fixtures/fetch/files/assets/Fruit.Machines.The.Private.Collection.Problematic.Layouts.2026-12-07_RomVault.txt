@@ -1,0 +1,33 @@
+========================
+PROBLEMATIC MFME LAYOUTS
+========================
+
+There are a very small handful of MFME games that still have cryptic startup errors and I was unable to solve their issues.  Even trying the games in older versions of MFME didn't help.  I have moved the problematic games into an isolated folder and perhaps someday, someone with more experience can get these games into an operational state for the rest of us.
+
+Crazy_Joker_(Barcrest)_[Swiss]_[Dx01]
+- clear hopper error
+
+Over_The_Moon_(Barcrest)_[C01_10jp]
+Over_The_Moon_(Barcrest)_[Dx01_10jp]
+- alarm 15
+
+Circus_(BWB)_[C01_15jp]
+Circus_(BWB)_[C02_15jp]
+- alarm 61
+
+Super_Cherry_(Eurocoin)_[Dutch]_[Dx01]
+- error 7
+
+Breakout_(JPM)_[Czech]_[Dx01]
+- refill error
+
+777_Heaven_(Project)_[C02_6jp]
+777_Heaven_(Project)_[Dx04_6jp]
+- E90.0 error
+
+Rotex_(Union)_[Dx01_25jp]
+Rotex_(Union)_[Dx02_25jp]
+Rotex_(Union)_[Dx03_25jp]
+Rotex_(Union)_[Dx04_25jp]
+Revolva_(Union)_[Dx01_25jp]
+- error 4500

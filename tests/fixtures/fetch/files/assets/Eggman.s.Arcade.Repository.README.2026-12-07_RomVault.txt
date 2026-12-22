@@ -1,0 +1,25 @@
+If these tools or dats help save you time or assist in your own preservation efforts, consider supporting the work:
+
+<a href="https://buymeacoffee.com/eggmansworld">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" height="45" alt="Buy Me a Coffee">
+</a>
+
+
+# Eggman’s Arcade Repository 
+
+## Overview
+Eggman’s Arcade Repository is a **preservation project** that archives arcade games to ensure their long-term retention. There are still thousands of games not yet emulated, but have been made available and are just floating around out there in the digital world. The goal is to provide a central archive where the files can survive long-term, even as forums, websites, and chatrooms disappear. 
+
+This repository is split up into 3 distinct datfile collections:
+
+🕹️ **Arcade Repo:** core collection of actual arcade games, sorted by manufacturer - system - game. There is a variety of games provided in various archival formats, such as hard drive images, hard drive file copies, recovery discs/USB, and extracted/unpacked files. Where applicable, updates and other game components are preserved alongside.
+
+🧰 **Arcade Repo Supplementary:** items that are directly related to the games such as artworks, multimedia, loaders, patches, utilities, source code and Omnimixes. 
+
+💻 **Arcade Repo Complementary:** Arcade-related materials that may be interesting to collect to complement arcade games or genres. Things such as spin-off PC games from an arcade franchise, newer arcade-style games made for alternate platforms, rhythm games for PC, community based rhythm games, and various arcade related components such as jukebox, karaoke, photo/sticker booths, vending machines and kiosks.
+
+⚠️ **Disclaimer:**  
+This repository is for archival and preservation purposes only.  
+No guarantees are made regarding playability, accuracy, or completeness.  
+Use at your own discretion.  
+Datfiles are only designed and tested for use with [RomVault](https://www.romvault.com). These dats may 

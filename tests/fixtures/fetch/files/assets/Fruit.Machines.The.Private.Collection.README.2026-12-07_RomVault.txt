@@ -1,0 +1,16 @@
+       █       
+      ██       
+     █  █         
+    █    █      ░▒█▀▀▀░█▀▀▄░█░▒█░░▀░░▀█▀░░░▒█▀▄▀█░█▀▀▄░█▀▄░█░░░░░▀░░█▀▀▄░█▀▀░█▀▀
+  ▄█▄     █▄▄   ░▒█▀▀░░█▄▄▀░█░▒█░░█▀░░█░░░░▒█▒█▒█░█▄▄█░█░░░█▀▀█░░█▀░█░▒█░█▀▀░▀▀▄
+▄█  ▀█▄ ▄█  ▀█▄ ░▒█░░░░▀░▀▀░░▀▀▀░▀▀▀░░▀░░░░▒█░░▒█░▀░░▀░▀▀▀░▀░░▀░▀▀▀░▀░░▀░▀▀▀░▀▀▀
+██   ██ ██   ██                      The Private Collection
+ ▀█▄▄█▀  ▀█▄▄█▀
+
+This collection of files is created for arcade game preservationists to faithfully preserve the game recreations of the Fruit Machine Emulation community. 
+
+Up until early 2026, MFME was pretty much the sole remaining emulator that still had games being created for it, although that was dwindling as the interest in a code-locked emulator with no future pathway 100% created its own stagnance.
+
+With the advances in AI and the proliferation of vibe coding, more than a fair share of new emulators have sprung to life. Most are targeting the newer video display cabinets, such as those made by companies like Novomatic/AGI/Astra/Bellfruit, Banilla, Barcrest, Blueprint, Electrocoin, Equinox, iBet, IGT, Inspired Gaming, MegaSlot, Prismatic, Scientific and Vantage. Unlike classic electromechanical, lamp-driven gambling cabinets, the advent of all-video cabinets drives costs down and increases interaction flexibility by dousing the player in a lot more eye candy. This might appeal to some players, but the old faithful will likely stick with the older lamped games for nostalgic purposes.
+
+This collection exists to preserve the gaming creations of the FME community. Websites and forums d

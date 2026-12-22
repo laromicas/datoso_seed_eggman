@@ -1,0 +1,178 @@
+{
+ "seed": "eggman",
+ "captured": "2026-12-22",
+ "notes": "The Datfiles releases trimmed to the processed tags (linuxloader, segaalldotnet) and the three \"latest\" releases; assets with a local backup copy are kept (zips rebuilt with their first DATs cut, text files as they are), the others are removed from the answers.",
+ "responses": [
+  {
+   "url": "https://github.com/Eggmansworld/Datfiles/releases/download/linuxloader/Linux.Loader.Collection.2026-12-05_RomVault.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Sat, 05 Dec 2026 18:02:46 GMT",
+    "ETag": "\"0x8DF52F9F78637EF\"",
+    "Content-Disposition": "attachment; filename=Linux.Loader.Collection.2026-12-05_RomVault.zip",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Linux.Loader.Collection.2026-12-05_RomVault.zip"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Datfiles/releases/download/segaalldotnet/Sega.ALL.Net.Collection.2025-06-20_RomVault.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Sat, 21 Jun 2025 10:13:33 GMT",
+    "ETag": "\"0x8DDB0AC473D399B\"",
+    "Content-Disposition": "attachment; filename=Sega.ALL.Net.Collection.2025-06-20_RomVault.zip",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Sega.ALL.Net.Collection.2025-06-20_RomVault.zip"
+  },
+  {
+   "url": "https://api.github.com/repos/Eggmansworld/Datfiles/releases?per_page=100",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"5deec3ed73e71dc1271fdc196b146934815780a9abf3fce2bec3ba0873d77c48\""
+   },
+   "body": "files/releases.json"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/TeknoParrot/releases/download/2026-12-13-update1/TeknoParrot.Collection.2026-12-13_RomVault.Rev.1.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Sun, 13 Dec 2026 23:56:31 GMT",
+    "ETag": "\"0x8DF5974B6207160\"",
+    "Content-Disposition": "attachment; filename=TeknoParrot.Collection.2026-12-13_RomVault.Rev.1.zip",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/TeknoParrot.Collection.2026-12-13_RomVault.Rev.1.zip"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/TeknoParrot/releases/download/2026-12-13-update1/TeknoParrot.Collection.Changelog.2026-12-13.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Sun, 13 Dec 2026 23:55:33 GMT",
+    "ETag": "\"0x8DF5974933A5517\"",
+    "Content-Disposition": "attachment; filename=TeknoParrot.Collection.Changelog.2026-12-13.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/TeknoParrot.Collection.Changelog.2026-12-13.txt"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/TeknoParrot/releases/download/2026-12-13-update1/TeknoParrot.Collection.Readme.2026-12-13.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Sun, 13 Dec 2026 23:55:32 GMT",
+    "ETag": "\"0x8DF59749326BC19\"",
+    "Content-Disposition": "attachment; filename=TeknoParrot.Collection.Readme.2026-12-13.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/TeknoParrot.Collection.Readme.2026-12-13.txt"
+  },
+  {
+   "url": "https://api.github.com/repos/Eggmansworld/TeknoParrot/releases/latest",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"ec291b51cec4c4eddd64bc70a7179a9e249a4cfd368ee9ad723436477ef3ca2c\"",
+    "Last-Modified": "Sun, 13 Dec 2026 23:56:44 GMT"
+   },
+   "body": "files/TeknoParrot-latest.json"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository/releases/download/2026-12-07/Eggman.s.Arcade.Repository.2026-12-07_RomVault.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 15:31:30 GMT",
+    "ETag": "\"0x8DF54772B0AE5E6\"",
+    "Content-Disposition": "attachment; filename=Eggman.s.Arcade.Repository.2026-12-07_RomVault.zip",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Eggman.s.Arcade.Repository.2026-12-07_RomVault.zip"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository/releases/download/2026-12-07/Eggman.s.Arcade.Repository.Changelog.2026-12-07_RomVault.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 15:31:34 GMT",
+    "ETag": "\"0x8DF54772D166055\"",
+    "Content-Disposition": "attachment; filename=Eggman.s.Arcade.Repository.Changelog.2026-12-07_RomVault.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Eggman.s.Arcade.Repository.Changelog.2026-12-07_RomVault.txt"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository/releases/download/2026-12-07/Eggman.s.Arcade.Repository.README.2026-12-07_RomVault.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 15:31:34 GMT",
+    "ETag": "\"0x8DF54772D4D5F79\"",
+    "Content-Disposition": "attachment; filename=Eggman.s.Arcade.Repository.README.2026-12-07_RomVault.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Eggman.s.Arcade.Repository.README.2026-12-07_RomVault.txt"
+  },
+  {
+   "url": "https://api.github.com/repos/Eggmansworld/Eggmans-Arcade-Repository/releases/latest",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"1d32d5fedfb3862a5b3881f5926df0ac6f1b5b468dadf05247f97202d7999737\"",
+    "Last-Modified": "Mon, 07 Dec 2026 15:34:15 GMT"
+   },
+   "body": "files/Eggmans-Arcade-Repository-latest.json"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/download/2026-12-07/Fruit.Machines.The.Private.Collection.2026-12-07_RomVault.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 18:55:48 GMT",
+    "ETag": "\"0x8DF5493B51D909B\"",
+    "Content-Disposition": "attachment; filename=Fruit.Machines.The.Private.Collection.2026-12-07_RomVault.zip",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Fruit.Machines.The.Private.Collection.2026-12-07_RomVault.zip"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/download/2026-12-07/Fruit.Machines.The.Private.Collection.Changelog.2026-12-07_RomVault.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 18:54:57 GMT",
+    "ETag": "\"0x8DF549396EB4A5C\"",
+    "Content-Disposition": "attachment; filename=Fruit.Machines.The.Private.Collection.Changelog.2026-12-07_RomVault.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Fruit.Machines.The.Private.Collection.Changelog.2026-12-07_RomVault.txt"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/download/2026-12-07/Fruit.Machines.The.Private.Collection.Problematic.Layouts.2026-12-07_RomVault.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 18:54:58 GMT",
+    "ETag": "\"0x8DF54939714C9D2\"",
+    "Content-Disposition": "attachment; filename=Fruit.Machines.The.Private.Collection.Problematic.Layouts.2026-12-07_RomVault.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Fruit.Machines.The.Private.Collection.Problematic.Layouts.2026-12-07_RomVault.txt"
+  },
+  {
+   "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/download/2026-12-07/Fruit.Machines.The.Private.Collection.README.2026-12-07_RomVault.txt",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 07 Dec 2026 18:54:58 GMT",
+    "ETag": "\"0x8DF5493973C7091\"",
+    "Content-Disposition": "attachment; filename=Fruit.Machines.The.Private.Collection.README.2026-12-07_RomVault.txt",
+    "Content-Type": "application/octet-stream"
+   },
+   "body": "files/assets/Fruit.Machines.The.Private.Collection.README.2026-12-07_RomVault.txt"
+  },
+  {
+   "url": "https://api.github.com/repos/Eggmansworld/Fruit_Machines-The-Private-Collection/releases/latest",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ETag": "W/\"077bacb939ef8c8239c0ea98145ac1b26a27adb237006c0bcb6da6e5c582d220\"",
+    "Last-Modified": "Mon, 07 Dec 2026 18:56:19 GMT"
+   },
+   "body": "files/Fruit_Machines-The-Private-Collection-latest.json"
+  }
+ ]
+}
