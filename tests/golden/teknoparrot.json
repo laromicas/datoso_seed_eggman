@@ -1,0 +1,102 @@
+{
+ "source": "teknoparrot",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "TeknoParrot Collection",
+   "kind": "folder",
+   "class": "TeknoparrotDat",
+   "header": {
+    "name": "TeknoParrot Collection",
+    "description": "/tmp/claude-1000/s/333399151296/scratchpad/tmppymaiae4/eggman/dats/teknoparrot/TeknoParrot Collection"
+   },
+   "name": "TeknoParrot Collection",
+   "seed": "eggman",
+   "date": "2026-12-13",
+   "version": "579062421",
+   "expected": {
+    "path": "Arcade/TeknoParrot",
+    "target": "Arcade/TeknoParrot/TeknoParrot Collection"
+   },
+   "members": [
+    {
+     "file": "TeknoParrot Collection (2026-12-13_RomVault).dat",
+     "header": {
+      "name": "TeknoParrot Collection",
+      "description": null,
+      "category": "Arcade",
+      "version": null,
+      "date": "2026-12-13",
+      "author": "Eggman",
+      "comment": "This is a RomVault-only dat due to how the empty folders and zero-byte files are handled. For more info, view the included README. PLEASE DO NOT DISTRIBUTE THIS DATFILE WITHOUT THE SUPPORTING CHANGELOG AND README, AS THEY CONTAIN VALUABLE INFORMATION ABOUT THIS COLLECTION.",
+      "url": "https://github.com/Eggmansworld/Datfiles",
+      "homepage": "https://github.com/Eggmansworld/TeknoParrot",
+      "TPUISchemaVersion": "1"
+     }
+    }
+   ]
+  },
+  {
+   "file": "TeknoParrot Supplementary",
+   "kind": "folder",
+   "class": "TeknoparrotDat",
+   "header": {
+    "name": "TeknoParrot Supplementary",
+    "description": "/tmp/claude-1000/s/333399151296/scratchpad/tmppymaiae4/eggman/dats/teknoparrot/TeknoParrot Supplementary"
+   },
+   "name": "TeknoParrot Supplementary",
+   "seed": "eggman",
+   "date": "2026-11-24",
+   "version": "37907312",
+   "expected": {
+    "path": "Arcade/TeknoParrot",
+    "target": "Arcade/TeknoParrot/TeknoParrot Supplementary"
+   },
+   "members": [
+    {
+     "file": "TeknoParrot Supplementary (2026-11-24_RomVault).dat",
+     "header": {
+      "name": "TeknoParrot Supplementary",
+      "description": null,
+      "category": "Arcade",
+      "version": null,
+      "date": "2026-11-24",
+      "author": "Eggman",
+      "comment": "This is a RomVault-only dat due to how the empty folders and zero-byte files are handled. For more info, view the included README. PLEASE DO NOT DISTRIBUTE THIS DATFILE WITHOUT THE SUPPORTING README'S, AS THEY CONTAIN VALUABLE INFORMATION ABOUT THE COLLECTION.",
+      "url": "https://github.com/Eggmansworld/TeknoParrot",
+      "homepage": null,
+      "TPUISchemaVersion": "1"
+     }
+    }
+   ]
+  }
+ ]
+}
