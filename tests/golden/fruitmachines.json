@@ -1,0 +1,3683 @@
+{
+ "source": "fruitmachines",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "EggmanFruitMachines",
+   "kind": "folder",
+   "class": "FruitMachinesDat",
+   "header": {
+    "name": "EggmanFruitMachines",
+    "description": "/tmp/claude-1000/s/333399151296/scratchpad/tmppymaiae4/eggman/dats/fruitmachines/EggmanFruitMachines"
+   },
+   "name": "EggmanFruitMachines",
+   "seed": "eggman",
+   "date": "2026-12-07",
+   "version": "213665541",
+   "expected": {
+    "path": "Arcade/Fruit/EggmanPrivate",
+    "target": "Arcade/Fruit/EggmanPrivate"
+   },
+   "members": [
+    {
+     "file": "!README/!README (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "!README",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Audio/Extras - Audio (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Audio",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/BBS/Extras - BBS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - BBS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Database/Extras - Database (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Database",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Arcade Simulator/Extras - Emulators - Arcade Simulator (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Arcade Simulator",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/BFMulator/Extras - Emulators - BFMulator (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - BFMulator",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/BVEE/Extras - Emulators - BVEE (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - BVEE",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Banilla Games/Extras - Emulators - Banilla Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Banilla Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/EFME/Extras - Emulators - EFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - EFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/EQME/Extras - Emulators - EQME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - EQME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/FME Forever/Extras - Emulators - FME Forever (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - FME Forever",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/IGME/Extras - Emulators - IGME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - IGME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/JFruit Desktop Edition/Extras - Emulators - JFruit Desktop Edition (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - JFruit Desktop Edition",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/JPeMu/Extras - Emulators - JPeMu (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - JPeMu",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MAGE/Extras - Emulators - MAGE (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MAGE",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MERC/Extras - Emulators - MERC (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MERC",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 1.0 to 10.1a/Extras - Emulators - MFME - MFME 1.0 to 10.1a (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 1.0 to 10.1a",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 1.1 to 10.1a all-in-one/Extras - Emulators - MFME - MFME 1.1 to 10.1a all-in-one (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 1.1 to 10.1a all-in-one",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 19.0 (12Jul2020) (Wizard)/Extras - Emulators - MFME - MFME 19.0 (12Jul2020) (Wizard) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 19.0 (12Jul2020) (Wizard)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 20.0 (05Jul2020) (Wizard)/Extras - Emulators - MFME - MFME 20.0 (05Jul2020) (Wizard) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 20.0 (05Jul2020) (Wizard)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 20.1 (03Aug2020) (Wizard)/Extras - Emulators - MFME - MFME 20.1 (03Aug2020) (Wizard) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 20.1 (03Aug2020) (Wizard)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 5.1 (01Jan2017) (Wizard)/Extras - Emulators - MFME - MFME 5.1 (01Jan2017) (Wizard) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 5.1 (01Jan2017) (Wizard)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME 6.1.0.363 (07Apr2018) (Wizard)/Extras - Emulators - MFME - MFME 6.1.0.363 (07Apr2018) (Wizard) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME 6.1.0.363 (07Apr2018) (Wizard)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MFME/MFME with post process bloom/Extras - Emulators - MFME - MFME with post process bloom (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MFME - MFME with post process bloom",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MK6 Emulator/Extras - Emulators - MK6 Emulator (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MK6 Emulator",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MPU3-4/Extras - Emulators - MPU3-4 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MPU3-4",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MSME/Extras - Emulators - MSME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MSME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/MVFME/Extras - Emulators - MVFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - MVFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Megaslot/Extras - Emulators - Megaslot (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Megaslot",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/PFME/Extras - Emulators - PFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - PFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Project Amber/Extras - Emulators - Project Amber (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Project Amber",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Project Amber/older versions/Extras - Emulators - Project Amber - older versions (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Project Amber - older versions",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/SGI Community/Extras - Emulators - SGI Community (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - SGI Community",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Slotto/Extras - Emulators - Slotto (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Slotto",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Soviet slot machines/Extras - Emulators - Soviet slot machines (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Soviet slot machines",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/Various/Extras - Emulators - Various (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - Various",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Emulators/XFME/Extras - Emulators - XFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Emulators - XFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Fonts/Extras - Fonts (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Fonts",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Ace/Extras - ROMs - Unemulated - Ace (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Ace",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Amcoe/Extras - ROMs - Unemulated - Amcoe (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Amcoe",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Barcrest/Extras - ROMs - Unemulated - Barcrest (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Barcrest",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Barcrest Rio/Extras - ROMs - Unemulated - Barcrest Rio (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Barcrest Rio",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Bellfruit/Extras - ROMs - Unemulated - Bellfruit (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Bellfruit",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/CMS/Extras - ROMs - Unemulated - CMS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - CMS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Electrocoin/Extras - ROMs - Unemulated - Electrocoin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Electrocoin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Empire/Extras - ROMs - Unemulated - Empire (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Empire",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/JPM/Extras - ROMs - Unemulated - JPM (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - JPM",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Maygay/Extras - ROMs - Unemulated - Maygay (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Maygay",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/Project/Extras - ROMs - Unemulated - Project (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - Project",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unemulated/QPS/Extras - ROMs - Unemulated - QPS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unemulated - QPS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Ace/Extras - ROMs - Unknown - Ace (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Ace",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/BWB/Extras - ROMs - Unknown - BWB (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - BWB",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Barcrest/Extras - ROMs - Unknown - Barcrest (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Barcrest",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Bellfruit/Extras - ROMs - Unknown - Bellfruit (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Bellfruit",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Errel/Extras - ROMs - Unknown - Errel (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Errel",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/JPM/Extras - ROMs - Unknown - JPM (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - JPM",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Maygay/Extras - ROMs - Unknown - Maygay (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Maygay",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Mazooma/Extras - ROMs - Unknown - Mazooma (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Mazooma",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/PCP/Extras - ROMs - Unknown - PCP (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - PCP",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Project Coin/Extras - ROMs - Unknown - Project Coin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Project Coin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/ROMs/Unknown/Various/Extras - ROMs - Unknown - Various (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - ROMs - Unknown - Various",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Displays/Extras - Resources - Displays (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Displays",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Docs/Extras - Resources - Docs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Docs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Flyers/Extras - Resources - Flyers (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Flyers",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Input/Extras - Resources - Input (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Input",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Layouts/Extras - Resources - Layouts (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Layouts",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Logos & Decals/Extras - Resources - Logos & Decals (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Logos & Decals",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Manuals/Extras - Resources - Manuals (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Manuals",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Reels/Extras - Resources - Reels (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Reels",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Resources/Sound Effects/Extras - Resources - Sound Effects (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Resources - Sound Effects",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Screenshots/Extras - Screenshots (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Screenshots",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Extras/Utilities/Extras - Utilities (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Extras - Utilities",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AGI Novomatic/extracted/Games - PC-based Video - AGI Novomatic - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AGI Novomatic - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AGI Novomatic/zpak/Games - PC-based Video - AGI Novomatic - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AGI Novomatic - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Android/Games - PC-based Video - Android (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Android",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK6 Emulator plus Pokies ROMs/Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK6 Emulator plus Pokies ROMs/MK4/Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK4 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK4",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK6 Emulator plus Pokies ROMs/MK5/Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK5 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK5",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK6 Emulator plus Pokies ROMs/MK6/Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK6 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK6",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK6 Emulator plus Pokies ROMs/MK6 USA/Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK6 USA (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK6 Emulator plus Pokies ROMs - MK6 USA",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK7 (Aristocrat Viridian)/Games - PC-based Video - Aristocrat MKx - MK7 (Aristocrat Viridian) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Aristocrat MKx - MK7 (Aristocrat Viridian)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/MK7 (Aristocrat Viridian)/Service Manuals/Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK7 (Aristocrat Viridian) - Service Manuals (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Aristocrat MKx - MK7 (Aristocrat Viridian) - Service Manuals",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/Save/Games - PC-based Video - Aristocrat MKx - Save (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Aristocrat MKx - Save",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/Unfinished/Games - PC-based Video - Aristocrat MKx - Unfinished (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Aristocrat MKx - Unfinished",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Aristocrat MKx/zpak/Games - PC-based Video - Aristocrat MKx - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Aristocrat MKx - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AstraNovo/zpak/Games - PC-based Video - AstraNovo - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AstraNovo - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AstraSlotto/HDD/Games - PC-based Video - AstraSlotto - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AstraSlotto - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AstraSlotto/extracted/Games - PC-based Video - AstraSlotto - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AstraSlotto - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AstraSlotto/standalone/Games - PC-based Video - AstraSlotto - standalone (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AstraSlotto - standalone",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/AstraSlotto/zpak/Games - PC-based Video - AstraSlotto - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - AstraSlotto - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Banilla Games/extracted/Games - PC-based Video - Banilla Games - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Banilla Games - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Banilla Games/zpak/Games - PC-based Video - Banilla Games - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Banilla Games - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/Extras/Manuals/Games - PC-based Video - Barcrest - Extras - Manuals (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - Extras - Manuals",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/Extras/Pics/Games - PC-based Video - Barcrest - Extras - Pics (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - Extras - Pics",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T7/Factory Images/Games - PC-based Video - Barcrest - T7 - Factory Images (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T7 - Factory Images",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T7/bpak/Games - PC-based Video - Barcrest - T7 - bpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T7 - bpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T7/extracted/Games - PC-based Video - Barcrest - T7 - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T7 - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T8/bpak/Games - PC-based Video - Barcrest - T8 - bpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T8 - bpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T8/extracted/Games - PC-based Video - Barcrest - T8 - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T8 - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest/T8/zpak/Games - PC-based Video - Barcrest - T8 - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest - T8 - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest Light & Wonder/bpak/Games - PC-based Video - Barcrest Light & Wonder - bpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest Light & Wonder - bpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Barcrest Light & Wonder/extracted/Games - PC-based Video - Barcrest Light & Wonder - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Barcrest Light & Wonder - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Bell-Fruit Video Eclipse/bfpkg/Games - PC-based Video - Bell-Fruit Video Eclipse - bfpkg (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Bell-Fruit Video Eclipse - bfpkg",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Bell-Fruit Video Eclipse/extracted/Games - PC-based Video - Bell-Fruit Video Eclipse - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Bell-Fruit Video Eclipse - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Bell-Fruit Video Eclipse/zpak/Games - PC-based Video - Bell-Fruit Video Eclipse - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Bell-Fruit Video Eclipse - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Blueprint Gaming/HDD/Games - PC-based Video - Blueprint Gaming - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Blueprint Gaming - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Blueprint Gaming/extracted/Games - PC-based Video - Blueprint Gaming - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Blueprint Gaming - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Blueprint Gaming/zpak/Games - PC-based Video - Blueprint Gaming - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Blueprint Gaming - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/CMS/zpak/Games - PC-based Video - CMS - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - CMS - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/EFME/Games - PC-based Video - EFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - EFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Electrocoin/HDD/Games - PC-based Video - Electrocoin - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Electrocoin - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Electrocoin/zpak/Games - PC-based Video - Electrocoin - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Electrocoin - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/IGT/HDD/Games - PC-based Video - IGT - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - IGT - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/IGT/OS/Games - PC-based Video - IGT - OS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - IGT - OS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/IGT/extracted/Games - PC-based Video - IGT - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - IGT - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/IGT/zpak/Games - PC-based Video - IGT - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - IGT - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Innov8 Gaming/HDD/Games - PC-based Video - Innov8 Gaming - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Innov8 Gaming - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Innov8 Gaming/zpak/Games - PC-based Video - Innov8 Gaming - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Innov8 Gaming - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Inspired Entertainment/HDD/Inspired Gaming multi-system HDD extraction/Fruit Machines, The Private Collection - Games - PC-based Video - Inspired Entertainment - HDD - Inspired Gaming multi-system HDD extraction (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Inspired Entertainment - HDD - Inspired Gaming multi-system HDD extraction",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Inspired Entertainment/Prismatic/EPROMs/Games - PC-based Video - Inspired Entertainment - Prismatic - EPROMs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Inspired Entertainment - Prismatic - EPROMs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Inspired Entertainment/Prismatic/extracted/Games - PC-based Video - Inspired Entertainment - Prismatic - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Inspired Entertainment - Prismatic - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Inspired Entertainment/extracted/Games - PC-based Video - Inspired Entertainment - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Inspired Entertainment - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Inspired Entertainment/zpak/Games - PC-based Video - Inspired Entertainment - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Inspired Entertainment - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/CF Card Images/Games - PC-based Video - JVL - CF Card Images (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - CF Card Images",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Documentation/Games Descriptions/Games - PC-based Video - JVL - Documentation - Games Descriptions (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Documentation - Games Descriptions",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Documentation/Manuals/Games - PC-based Video - JVL - Documentation - Manuals (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Documentation - Manuals",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Documentation/Photos/Games - PC-based Video - JVL - Documentation - Photos (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Documentation - Photos",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Documentation/Publicity/Games - PC-based Video - JVL - Documentation - Publicity (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Documentation - Publicity",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Documentation/Web Pages/Games - PC-based Video - JVL - Documentation - Web Pages (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Documentation - Web Pages",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/Concorde 2 Plus/Games - PC-based Video - JVL - Restore CDs - Concorde 2 Plus (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - Concorde 2 Plus",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/Concorde 3 (Plus)/Games - PC-based Video - JVL - Restore CDs - Concorde 3 (Plus) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - Concorde 3 (Plus)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/Games - PC-based Video - JVL - Restore CDs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/Retro9/Games - PC-based Video - JVL - Restore CDs - Retro9 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - Retro9",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch 10 Plus/Games - PC-based Video - JVL - Restore CDs - iTouch 10 Plus (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch 10 Plus",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch 11/Games - PC-based Video - JVL - Restore CDs - iTouch 11 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch 11",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch 8/Games - PC-based Video - JVL - Restore CDs - iTouch 8 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch 8",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch 8 Plus/Games - PC-based Video - JVL - Restore CDs - iTouch 8 Plus (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch 8 Plus",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch 9/Games - PC-based Video - JVL - Restore CDs - iTouch 9 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch 9",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch HD2/Games - PC-based Video - JVL - Restore CDs - iTouch HD2 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch HD2",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/JVL/Restore CDs/iTouch HD3/Games - PC-based Video - JVL - Restore CDs - iTouch HD3 (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - JVL - Restore CDs - iTouch HD3",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/MVFME/Games - PC-based Video - MVFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - MVFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/MegaSlot Games/Games - PC-based Video - MegaSlot Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - MegaSlot Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/PFME/Games - PC-based Video - PFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - PFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Power Games/zpak/Games - PC-based Video - Power Games - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Power Games - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Project Coin/zpak/Games - PC-based Video - Project Coin - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Project Coin - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Reflex/extracted/Games - PC-based Video - Reflex - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Reflex - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Reflex/zpak/Games - PC-based Video - Reflex - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Reflex - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Scientific Games/HDD/Games - PC-based Video - Scientific Games - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Scientific Games - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Scientific Games/extracted/Games - PC-based Video - Scientific Games - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Scientific Games - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Storm/HDD/Games - PC-based Video - Storm - HDD (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Storm - HDD",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Storm/extracted/Games - PC-based Video - Storm - extracted (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Storm - extracted",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Storm/zpak/Games - PC-based Video - Storm - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - Storm - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/UFME/Games - PC-based Video - UFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - UFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/VBet/zpak/Games - PC-based Video - VBet - zpak (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - VBet - zpak",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/Vantage Gaming/Vantage Gaming multi-system HDD extraction/Fruit Machines, The Private Collection - Games - PC-based Video - Vantage Gaming - Vantage Gaming multi-system HDD extraction (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Fruit Machines, The Private Collection - Games - PC-based Video - Vantage Gaming - Vantage Gaming multi-system HDD extraction",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/XFME/Games - PC-based Video - XFME (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - XFME",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/PC-based Video/iBet Games/Games - PC-based Video - iBet Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - PC-based Video - iBet Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/BFMulator/Games - Reel-based FME - BFMulator (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - BFMulator",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/ACE/Games - Reel-based FME - JFruit MFME Online - ACE (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - ACE",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Astra/Games - Reel-based FME - JFruit MFME Online - Astra (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Astra",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Barcrest/Games - Reel-based FME - JFruit MFME Online - Barcrest (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Barcrest",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Electrocoin/Games - Reel-based FME - JFruit MFME Online - Electrocoin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Electrocoin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Electromechanical/Games - Reel-based FME - JFruit MFME Online - Electromechanical (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Electromechanical",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Fair Gaming/Games - Reel-based FME - JFruit MFME Online - Fair Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Fair Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/JPM/Games - Reel-based FME - JFruit MFME Online - JPM (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - JPM",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Leisure Games/Games - Reel-based FME - JFruit MFME Online - Leisure Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Leisure Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Marian Electronics/Games - Reel-based FME - JFruit MFME Online - Marian Electronics (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Marian Electronics",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Miscellaneous/Games - Reel-based FME - JFruit MFME Online - Miscellaneous (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Miscellaneous",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Red Gaming/Games - Reel-based FME - JFruit MFME Online - Red Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Red Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Subelectro - Trident Games/Games - Reel-based FME - JFruit MFME Online - Subelectro - Trident Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Subelectro - Trident Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JFruit MFME Online/Summit Coin/Games - Reel-based FME - JFruit MFME Online - Summit Coin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JFruit MFME Online - Summit Coin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/JPeMu/Games - Reel-based FME - JPeMu (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - JPeMu",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/!!non-working/Games - Reel-based FME - MFME - !!non-working (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - !!non-working",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/!Electromechanical/Games - Reel-based FME - MFME - !Electromechanical (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - !Electromechanical",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/!Hybrids/Games - Reel-based FME - MFME - !Hybrids (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - !Hybrids",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/!Vendorless/Games - Reel-based FME - MFME - !Vendorless (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - !Vendorless",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/AC Games/Games - Reel-based FME - MFME - AC Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - AC Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/ACE/Games - Reel-based FME - MFME - ACE (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - ACE",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/AD Ltd/Games - Reel-based FME - MFME - AD Ltd (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - AD Ltd",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/AET-Coinworld/Games - Reel-based FME - MFME - AET-Coinworld (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - AET-Coinworld",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Associated Leisure/Games - Reel-based FME - MFME - Associated Leisure (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Associated Leisure",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Astra/Games - Reel-based FME - MFME - Astra (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Astra",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Automatic Fruit Designs/Games - Reel-based FME - MFME - Automatic Fruit Designs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Automatic Fruit Designs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/BAS/Games - Reel-based FME - MFME - BAS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - BAS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/BWB/Games - Reel-based FME - MFME - BWB (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - BWB",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Barcrest/Games - Reel-based FME - MFME - Barcrest (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Barcrest",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Bellfruit/Games - Reel-based FME - MFME - Bellfruit (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Bellfruit",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Betcom/Games - Reel-based FME - MFME - Betcom (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Betcom",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Blueprint/Games - Reel-based FME - MFME - Blueprint (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Blueprint",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/CMS/Games - Reel-based FME - MFME - CMS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - CMS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/CTL/Games - Reel-based FME - MFME - CTL (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - CTL",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Castle/Games - Reel-based FME - MFME - Castle (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Castle",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Clubmaster/Games - Reel-based FME - MFME - Clubmaster (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Clubmaster",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Coinworld/Games - Reel-based FME - MFME - Coinworld (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Coinworld",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Concept Games/Games - Reel-based FME - MFME - Concept Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Concept Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Cool Games/Games - Reel-based FME - MFME - Cool Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Cool Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Crystal/Games - Reel-based FME - MFME - Crystal (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Crystal",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/DJE/Games - Reel-based FME - MFME - DJE (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - DJE",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Delta/Games - Reel-based FME - MFME - Delta (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Delta",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Dolbeck Systems/Games - Reel-based FME - MFME - Dolbeck Systems (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Dolbeck Systems",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Elam/Games - Reel-based FME - MFME - Elam (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Elam",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Electrocoin/Games - Reel-based FME - MFME - Electrocoin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Electrocoin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Empire/Games - Reel-based FME - MFME - Empire (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Empire",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Eurocoin/Games - Reel-based FME - MFME - Eurocoin (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Eurocoin",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Eurogames/Games - Reel-based FME - MFME - Eurogames (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Eurogames",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Eurotek/Games - Reel-based FME - MFME - Eurotek (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Eurotek",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Extreme Gaming/Games - Reel-based FME - MFME - Extreme Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Extreme Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Fairplay/Games - Reel-based FME - MFME - Fairplay (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Fairplay",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Games Media/Games - Reel-based FME - MFME - Games Media (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Games Media",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Gemini/Games - Reel-based FME - MFME - Gemini (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Gemini",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Global/Games - Reel-based FME - MFME - Global (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Global",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/IGT/Games - Reel-based FME - MFME - IGT (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - IGT",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Impulse Gaming/Games - Reel-based FME - MFME - Impulse Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Impulse Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/JPM/Games - Reel-based FME - MFME - JPM (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - JPM",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Leisurama/Games - Reel-based FME - MFME - Leisurama (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Leisurama",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/MAB Systems/Games - Reel-based FME - MFME - MAB Systems (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - MAB Systems",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/MDM/Games - Reel-based FME - MFME - MDM (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - MDM",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Maygay/Games - Reel-based FME - MFME - Maygay (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Maygay",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Mazooma/Games - Reel-based FME - MFME - Mazooma (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Mazooma",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Newby/Games - Reel-based FME - MFME - Newby (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Newby",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Nova/Games - Reel-based FME - MFME - Nova (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Nova",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/PCP/Games - Reel-based FME - MFME - PCP (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - PCP",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Pearson/Games - Reel-based FME - MFME - Pearson (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Pearson",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Proconn/Games - Reel-based FME - MFME - Proconn (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Proconn",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Project/Games - Reel-based FME - MFME - Project (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Project",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Pure Leisure/Games - Reel-based FME - MFME - Pure Leisure (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Pure Leisure",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/QPS/Games - Reel-based FME - MFME - QPS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - QPS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/RAL/Games - Reel-based FME - MFME - RAL (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - RAL",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Red Gaming/Games - Reel-based FME - MFME - Red Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Red Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Reflex/Games - Reel-based FME - MFME - Reflex (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Reflex",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Sub Trident Gaming/Games - Reel-based FME - MFME - Sub Trident Gaming (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Sub Trident Gaming",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Union Games/Games - Reel-based FME - MFME - Union Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Union Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/VFS/Games - Reel-based FME - MFME - VFS (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - VFS",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Vivid/Games - Reel-based FME - MFME - Vivid (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Vivid",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/MFME/Voodoo Games/Games - Reel-based FME - MFME - Voodoo Games (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - MFME - Voodoo Games",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/Project Amber/!README/Games - Reel-based FME - Project Amber - !README (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - Project Amber - !README",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/Project Amber/Layouts/Games - Reel-based FME - Project Amber - Layouts (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - Project Amber - Layouts",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/Project Amber/ROMs/Games - Reel-based FME - Project Amber - ROMs (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - Project Amber - ROMs",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Reel-based FME/Various Simulations/Games - Reel-based FME - Various Simulations (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Reel-based FME - Various Simulations",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Standalone/PC-based Ports/Games - Standalone - PC-based Ports (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Standalone - PC-based Ports",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Standalone/SWP-Quiz Machines (WinXP era)/Games - Standalone - SWP-Quiz Machines (WinXP era) (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Standalone - SWP-Quiz Machines (WinXP era)",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    },
+    {
+     "file": "Games/Standalone/Scientific Games/Monopoly Money Grab/Games - Standalone - Scientific Games - Monopoly Money Grab (2026-12-07_RomVault).xml",
+     "header": {
+      "name": "Games - Standalone - Scientific Games - Monopoly Money Grab",
+      "description": null,
+      "category": "Arcade Gambling",
+      "version": null,
+      "date": "2026-12-07",
+      "author": "Eggman",
+      "url": "https://github.com/Eggmansworld/Fruit_Machines-The-Private-Collection",
+      "homepage": "https://github.com/Eggmansworld",
+      "comment": null,
+      "romvault": null
+     }
+    }
+   ]
+  }
+ ]
+}
