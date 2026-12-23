@@ -84,6 +84,7 @@ def test_fruit_machines_zip_is_extracted_into_one_collection_folder(tmp_path, mo
     from datoso_seed_eggman.classes import GithubDatRelease
     from datoso_seed_eggman.dats import FRUIT_MACHINES
     monkeypatch.setattr(fetch.folder_helper, 'dats', tmp_path)
+    monkeypatch.setattr(GithubDatRelease, 'filtered_links', lambda self: self.zip_links)  # not the user's backup
     name = 'Fruit.Machines.The.Private.Collection.2026-11-23_RomVault.zip'
     with zipfile.ZipFile(tmp_path / name, 'w') as archive:
         archive.writestr('Extras/Audio/Extras - Audio (2026-11-23_RomVault).xml', FRUIT)
