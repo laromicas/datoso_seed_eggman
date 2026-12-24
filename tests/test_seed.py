@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 
 import pytest
+from datoso.features.exports import run_export
 from datoso.seed import DatInfo
 from datoso.testing import check_definition, golden, name_info, run_offline
 
@@ -35,6 +36,14 @@ def test_run(tmp_path):
         'Arcade/TeknoParrot/TeknoParrot Collection/TeknoParrot Collection (2026-12-13_RomVault).dat',
         'Arcade/TeknoParrot/TeknoParrot Supplementary/TeknoParrot Supplementary (2026-11-24_RomVault).dat',
     ]
+
+
+def test_the_texts_are_exported(tmp_path):
+    run_offline(SEED, FETCH, tmp_path)
+    dats = next(tmp_path.rglob('extras')).parent
+    written, _ = run_export(SEED.exports[0], dats, tmp_path / 'mine')
+    files = [path for path in (tmp_path / 'mine').rglob('*') if path.is_file()]
+    assert (written, bool(files)) == (len(files), True)
 
 
 @pytest.fixture

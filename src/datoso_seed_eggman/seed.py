@@ -1,4 +1,4 @@
-"""The 2.0 definition of the seed (datoso 2 uses it from phase 8 of the overhaul; until then the 1.x modules)."""
+"""The definition of the seed."""
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -8,6 +8,7 @@ from zipfile import BadZipFile, ZipFile
 from datoso.seed import (
     DatInfo,
     DownloadError,
+    Export,
     FetchContext,
     NameContext,
     NameParts,
@@ -155,5 +156,6 @@ SEED = SeedDefinition(
         {'name': 'TeknoParrot', 'source': 'teknoparrot', 'rules': [
             {'key': 'name', 'operator': 'starts_with', 'value': 'TeknoParrot '}, BY_EGGMAN]},
     ),
+    exports=(Export('Extras', 'extras/**/*'),),
     backup='files',
 )
