@@ -25,6 +25,9 @@ full download). GitHub limits unauthenticated API calls to 60 per hour.
 **Sega ALL.Net** DATs (into
 `Arcade/TeknoParrot/…`, `Arcade/Sega/Lindbergh/LinuxLoader/…`); the other collections are downloaded but not processed yet.
 
+The text files of the releases can go to a folder of yours after each fetch:
+`datoso config --set EGGMAN.ExportExtras /my/folder --yes`.
+
 ## Installation
 
 Requires Python 3.11+. Use pip (a virtual environment is recommended):
