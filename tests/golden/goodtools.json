@@ -1,0 +1,736 @@
+{
+ "source": "goodtools",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "!Support files.dat",
+   "folder": "!Support files",
+   "header": {
+    "name": "!Support files",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-10",
+    "comment": "fully enabled config file, and copies of miss.txt",
+    "romvault": ""
+   },
+   "name": "GoodTools - !Support files",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/!Support files",
+    "target": "Other/GoodTools/!Support files/!Support files.dat"
+   }
+  },
+  {
+   "file": "Good2600 v3.14.dat",
+   "folder": "Good2600 v3.14",
+   "header": {
+    "name": "Good2600 v3.14",
+    "version": "3.14",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - Good2600",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/Good2600",
+    "target": "Other/GoodTools/Good2600/Good2600 v3.14.dat"
+   }
+  },
+  {
+   "file": "Good5200 v2.01.dat",
+   "folder": "Good5200 v2.01",
+   "header": {
+    "name": "Good5200 v2.01",
+    "version": "2.01",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - Good5200",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/Good5200",
+    "target": "Other/GoodTools/Good5200/Good5200 v2.01.dat"
+   }
+  },
+  {
+   "file": "Good7800 v3.28.dat",
+   "folder": "Good7800 v3.28",
+   "header": {
+    "name": "Good7800 v3.28",
+    "version": "3.28",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - Good7800",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/Good7800",
+    "target": "Other/GoodTools/Good7800/Good7800 v3.28.dat"
+   }
+  },
+  {
+   "file": "GoodCPC v3.1415.dat",
+   "folder": "GoodCPC v3.1415",
+   "header": {
+    "name": "GoodCPC v3.1415",
+    "version": "3.1415",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodCPC",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodCPC",
+    "target": "Other/GoodTools/GoodCPC/GoodCPC v3.1415.dat"
+   }
+  },
+  {
+   "file": "GoodChaF v3.1415.dat",
+   "folder": "GoodChaF v3.1415",
+   "header": {
+    "name": "GoodChaF v3.1415",
+    "version": "3.1415",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodChaF",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodChaF",
+    "target": "Other/GoodTools/GoodChaF/GoodChaF v3.1415.dat"
+   }
+  },
+  {
+   "file": "GoodCoCo v3.27.dat",
+   "folder": "GoodCoCo v3.27",
+   "header": {
+    "name": "GoodCoCo v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodCoCo",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodCoCo",
+    "target": "Other/GoodTools/GoodCoCo/GoodCoCo v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodCol v3.14.dat",
+   "folder": "GoodCol v3.14",
+   "header": {
+    "name": "GoodCol v3.14",
+    "version": "3.14",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodCol",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodCol",
+    "target": "Other/GoodTools/GoodCol/GoodCol v3.14.dat"
+   }
+  },
+  {
+   "file": "GoodGB64 v3.00.dat",
+   "folder": "GoodGB64 v3.00",
+   "header": {
+    "name": "GoodGB64 v3.00",
+    "version": "3.00",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGB64",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGB64",
+    "target": "Other/GoodTools/GoodGB64/GoodGB64 v3.00.dat"
+   }
+  },
+  {
+   "file": "GoodGBA v3.27 (no videos).dat",
+   "folder": "GoodGBA v3.27 (no videos)",
+   "header": {
+    "name": "GoodGBA v3.27 (no videos)",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGBA (no videos)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGBA (no videos)",
+    "target": "Other/GoodTools/GoodGBA (no videos)/GoodGBA v3.27 (no videos).dat"
+   }
+  },
+  {
+   "file": "GoodGBA v3.27 (videos only).dat",
+   "folder": "GoodGBA v3.27 (videos only)",
+   "header": {
+    "name": "GoodGBA v3.27 (videos only)",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGBA (videos only)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGBA (videos only)",
+    "target": "Other/GoodTools/GoodGBA (videos only)/GoodGBA v3.27 (videos only).dat"
+   }
+  },
+  {
+   "file": "GoodGBx v3.14.dat",
+   "folder": "GoodGBx v3.14",
+   "header": {
+    "name": "GoodGBx v3.14",
+    "version": "3.14",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGBx",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGBx",
+    "target": "Other/GoodTools/GoodGBx/GoodGBx v3.14.dat"
+   }
+  },
+  {
+   "file": "GoodGCOM v3.27.dat",
+   "folder": "GoodGCOM v3.27",
+   "header": {
+    "name": "GoodGCOM v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGCOM",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGCOM",
+    "target": "Other/GoodTools/GoodGCOM/GoodGCOM v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodGG v3.20.dat",
+   "folder": "GoodGG v3.20",
+   "header": {
+    "name": "GoodGG v3.20",
+    "version": "3.20",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGG",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGG",
+    "target": "Other/GoodTools/GoodGG/GoodGG v3.20.dat"
+   }
+  },
+  {
+   "file": "GoodGen v3.21.dat",
+   "folder": "GoodGen v3.21",
+   "header": {
+    "name": "GoodGen v3.21",
+    "version": "3.21",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodGen",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodGen",
+    "target": "Other/GoodTools/GoodGen/GoodGen v3.21.dat"
+   }
+  },
+  {
+   "file": "GoodINTV v2.03.dat",
+   "folder": "GoodINTV v2.03",
+   "header": {
+    "name": "GoodINTV v2.03",
+    "version": "2.03",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodINTV",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodINTV",
+    "target": "Other/GoodTools/GoodINTV/GoodINTV v2.03.dat"
+   }
+  },
+  {
+   "file": "GoodJag v2.01.dat",
+   "folder": "GoodJag v2.01",
+   "header": {
+    "name": "GoodJag v2.01",
+    "version": "2.01",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodJag",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodJag",
+    "target": "Other/GoodTools/GoodJag/GoodJag v2.01.dat"
+   }
+  },
+  {
+   "file": "GoodLynx v2.01.dat",
+   "folder": "GoodLynx v2.01",
+   "header": {
+    "name": "GoodLynx v2.01",
+    "version": "2.01",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodLynx",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodLynx",
+    "target": "Other/GoodTools/GoodLynx/GoodLynx v2.01.dat"
+   }
+  },
+  {
+   "file": "GoodMO5 v3.1415.dat",
+   "folder": "GoodMO5 v3.1415",
+   "header": {
+    "name": "GoodMO5 v3.1415",
+    "version": "3.1415",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodMO5",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodMO5",
+    "target": "Other/GoodTools/GoodMO5/GoodMO5 v3.1415.dat"
+   }
+  },
+  {
+   "file": "GoodMSX1 v0.999.3.dat",
+   "folder": "GoodMSX1 v0.999.3",
+   "header": {
+    "name": "GoodMSX1 v0.999.3",
+    "version": "0.999.3",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodMSX1",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodMSX1",
+    "target": "Other/GoodTools/GoodMSX1/GoodMSX1 v0.999.3.dat"
+   }
+  },
+  {
+   "file": "GoodMSX2 v0.999.3.dat",
+   "folder": "GoodMSX2 v0.999.3",
+   "header": {
+    "name": "GoodMSX2 v0.999.3",
+    "version": "0.999.3",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodMSX2",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodMSX2",
+    "target": "Other/GoodTools/GoodMSX2/GoodMSX2 v0.999.3.dat"
+   }
+  },
+  {
+   "file": "GoodMTX v3.1415.dat",
+   "folder": "GoodMTX v3.1415",
+   "header": {
+    "name": "GoodMTX v3.1415",
+    "version": "3.1415",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodMTX",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodMTX",
+    "target": "Other/GoodTools/GoodMTX/GoodMTX v3.1415.dat"
+   }
+  },
+  {
+   "file": "GoodN64 v3.27.dat",
+   "folder": "GoodN64 v3.27",
+   "header": {
+    "name": "GoodN64 v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-10",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodN64",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodN64",
+    "target": "Other/GoodTools/GoodN64/GoodN64 v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodNES v3.23b.dat",
+   "folder": "GoodNES v3.23b",
+   "header": {
+    "name": "GoodNES v3.23b",
+    "version": "3.23b",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "normalized iNES headers with -fixnes option. dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodNES",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodNES",
+    "target": "Other/GoodTools/GoodNES/GoodNES v3.23b.dat"
+   }
+  },
+  {
+   "file": "GoodNGPx v3.27.dat",
+   "folder": "GoodNGPx v3.27",
+   "header": {
+    "name": "GoodNGPx v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodNGPx",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodNGPx",
+    "target": "Other/GoodTools/GoodNGPx/GoodNGPx v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodOric v2.01.dat",
+   "folder": "GoodOric v2.01",
+   "header": {
+    "name": "GoodOric v2.01",
+    "version": "2.01",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodOric",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodOric",
+    "target": "Other/GoodTools/GoodOric/GoodOric v2.01.dat"
+   }
+  },
+  {
+   "file": "GoodPCE v1.09a.dat",
+   "folder": "GoodPCE v1.09a",
+   "header": {
+    "name": "GoodPCE v1.09a",
+    "version": "1.09a",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodPCE",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodPCE",
+    "target": "Other/GoodTools/GoodPCE/GoodPCE v1.09a.dat"
+   }
+  },
+  {
+   "file": "GoodPSID v3.22.dat",
+   "folder": "GoodPSID v3.22",
+   "header": {
+    "name": "GoodPSID v3.22",
+    "version": "3.22",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodPSID",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodPSID",
+    "target": "Other/GoodTools/GoodPSID/GoodPSID v3.22.dat"
+   }
+  },
+  {
+   "file": "GoodPico v3.15.dat",
+   "folder": "GoodPico v3.15",
+   "header": {
+    "name": "GoodPico v3.15",
+    "version": "3.15",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodPico",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodPico",
+    "target": "Other/GoodTools/GoodPico/GoodPico v3.15.dat"
+   }
+  },
+  {
+   "file": "GoodSAMC v2.03.dat",
+   "folder": "GoodSAMC v2.03",
+   "header": {
+    "name": "GoodSAMC v2.03",
+    "version": "2.03",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodSAMC",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodSAMC",
+    "target": "Other/GoodTools/GoodSAMC/GoodSAMC v2.03.dat"
+   }
+  },
+  {
+   "file": "GoodSMS v3.20.dat",
+   "folder": "GoodSMS v3.20",
+   "header": {
+    "name": "GoodSMS v3.20",
+    "version": "3.20",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodSMS",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodSMS",
+    "target": "Other/GoodTools/GoodSMS/GoodSMS v3.20.dat"
+   }
+  },
+  {
+   "file": "GoodSNES v3.27.dat",
+   "folder": "GoodSNES v3.27",
+   "header": {
+    "name": "GoodSNES v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodSNES",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodSNES",
+    "target": "Other/GoodTools/GoodSNES/GoodSNES v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodSPC v3.22.dat",
+   "folder": "GoodSPC v3.22",
+   "header": {
+    "name": "GoodSPC v3.22",
+    "version": "3.22",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodSPC",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodSPC",
+    "target": "Other/GoodTools/GoodSPC/GoodSPC v3.22.dat"
+   }
+  },
+  {
+   "file": "GoodSV v3.27.dat",
+   "folder": "GoodSV v3.27",
+   "header": {
+    "name": "GoodSV v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodSV",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodSV",
+    "target": "Other/GoodTools/GoodSV/GoodSV v3.27.dat"
+   }
+  },
+  {
+   "file": "GoodVBoy v3.1415.dat",
+   "folder": "GoodVBoy v3.1415",
+   "header": {
+    "name": "GoodVBoy v3.1415",
+    "version": "3.1415",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodVBoy",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodVBoy",
+    "target": "Other/GoodTools/GoodVBoy/GoodVBoy v3.1415.dat"
+   }
+  },
+  {
+   "file": "GoodVect v1.06.dat",
+   "folder": "GoodVect v1.06",
+   "header": {
+    "name": "GoodVect v1.06",
+    "version": "1.06",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodVect",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodVect",
+    "target": "Other/GoodTools/GoodVect/GoodVect v1.06.dat"
+   }
+  },
+  {
+   "file": "GoodWSx v3.27.dat",
+   "folder": "GoodWSx v3.27",
+   "header": {
+    "name": "GoodWSx v3.27",
+    "version": "3.27",
+    "description": "GoodTools Collection",
+    "author": "Cowering (dat by Eggman)",
+    "date": "2025-04-01",
+    "comment": "dir2dat of completed GoodTools sets",
+    "romvault": ""
+   },
+   "name": "GoodTools - GoodWSx",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/GoodTools/GoodWSx",
+    "target": "Other/GoodTools/GoodWSx/GoodWSx v3.27.dat"
+   }
+  }
+ ]
+}

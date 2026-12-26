@@ -1,0 +1,547 @@
+{
+ "source": "laserdisc",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "!README (2026-09-01_RomVault).xml",
+   "folder": "Laserdisc Collection/!README",
+   "header": {
+    "name": "!README",
+    "description": "",
+    "category": "Laserdisc Collection",
+    "version": "",
+    "date": "2026-09-01",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - !README",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/!README",
+    "target": "Arcade/Laserdisc Collection/!README/!README (2026-09-01_RomVault).xml"
+   }
+  },
+  {
+   "file": "Ares (2026-09-01_RomVault).xml",
+   "folder": "Laserdisc Collection/Ares",
+   "header": {
+    "name": "Ares",
+    "description": "",
+    "category": "Laserdisc Collection",
+    "version": "",
+    "date": "2026-09-01",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://techdocs.exodusemulator.com/Console/PioneerLaserActive/Software.html#emulation",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Ares",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Ares",
+    "target": "Arcade/Laserdisc Collection/Ares/Ares (2026-09-01_RomVault).xml"
+   }
+  },
+  {
+   "file": "Daphne (2026-09-01_RomVault).xml",
+   "folder": "Laserdisc Collection/Daphne",
+   "header": {
+    "name": "Daphne",
+    "description": "",
+    "category": "Laserdisc Collection",
+    "version": "",
+    "date": "2026-09-01",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Daphne",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Daphne",
+    "target": "Arcade/Laserdisc Collection/Daphne/Daphne (2026-09-01_RomVault).xml"
+   }
+  },
+  {
+   "file": "Hypseus Singe (2026-09-01_RomVault).xml",
+   "folder": "Laserdisc Collection/Hypseus Singe",
+   "header": {
+    "name": "Hypseus Singe",
+    "description": "",
+    "category": "Laserdisc Collection",
+    "version": "",
+    "date": "2026-09-01",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://github.com/DirtBagXon/hypseus-singe",
+    "comment": "https://dirtbagxon.itch.io/hypseus",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Hypseus Singe",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Hypseus Singe",
+    "target": "Arcade/Laserdisc Collection/Hypseus Singe/Hypseus Singe (2026-09-01_RomVault).xml"
+   }
+  },
+  {
+   "file": "Amiga Genlock Project (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Amiga Genlock Project",
+   "header": {
+    "name": "Amiga Genlock Project",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Amiga Genlock Project",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Amiga Genlock Project",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Amiga Genlock Project/Amiga Genlock Project (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Daphne4K (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Daphne4K",
+   "header": {
+    "name": "Daphne4K",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Daphne4K",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Daphne4K",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Daphne4K/Daphne4K (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "DaphneAI (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/DaphneAI",
+   "header": {
+    "name": "DaphneAI",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - DaphneAI",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/DaphneAI",
+    "target": "Arcade/Laserdisc Collection/Supplementary/DaphneAI/DaphneAI (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Daphne (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Daphne",
+   "header": {
+    "name": "Extras - Daphne",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Daphne",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Daphne",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Daphne/Extras - Daphne (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Hypseus Singe (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Hypseus Singe",
+   "header": {
+    "name": "Extras - Hypseus Singe",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Hypseus Singe",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Hypseus Singe",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Hypseus Singe/Extras - Hypseus Singe (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Manuals (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Manuals",
+   "header": {
+    "name": "Extras - Manuals",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Manuals",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Manuals",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Manuals/Extras - Manuals (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Printed Media (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Printed Media",
+   "header": {
+    "name": "Extras - Printed Media",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Printed Media",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Printed Media",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Printed Media/Extras - Printed Media (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Production Materials (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Production Materials",
+   "header": {
+    "name": "Extras - Production Materials",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Production Materials",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Production Materials",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Production Materials/Extras - Production Materials (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - ROMs (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/ROMs",
+   "header": {
+    "name": "Extras - ROMs",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - ROMs",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/ROMs",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/ROMs/Extras - ROMs (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Strategy Guides (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Strategy Guides",
+   "header": {
+    "name": "Extras - Strategy Guides",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Strategy Guides",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Strategy Guides",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Strategy Guides/Extras - Strategy Guides (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Tools (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Tools",
+   "header": {
+    "name": "Extras - Tools",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Tools",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Tools",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Tools/Extras - Tools (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Extras - Web Archives (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Extras/Web Archives",
+   "header": {
+    "name": "Extras - Web Archives",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Extras - Web Archives",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Extras/Web Archives",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Extras/Web Archives/Extras - Web Archives (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Hypseus Singe 4K (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Hypseus Singe 4K",
+   "header": {
+    "name": "Hypseus Singe 4K",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Hypseus Singe 4K",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Hypseus Singe 4K",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Hypseus Singe 4K/Hypseus Singe 4K (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Hypseus Singe HD AI (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Hypseus Singe HD AI",
+   "header": {
+    "name": "Hypseus Singe HD AI",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Hypseus Singe HD AI",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Hypseus Singe HD AI",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Hypseus Singe HD AI/Hypseus Singe HD AI (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "MAME (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/MAME",
+   "header": {
+    "name": "MAME",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - MAME",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/MAME",
+    "target": "Arcade/Laserdisc Collection/Supplementary/MAME/MAME (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Ports (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Ports",
+   "header": {
+    "name": "Ports",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "comment": "",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "romvault": ""
+   },
+   "name": "Laserdisc - Ports",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Ports",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Ports/Ports (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Standalone (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Standalone",
+   "header": {
+    "name": "Standalone",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "comment": "",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": ""
+   },
+   "name": "Laserdisc - Standalone",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Standalone",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Standalone/Standalone (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Video - Game (raw) (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Video/Game (raw)",
+   "header": {
+    "name": "Video - Game (raw)",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Video - Game (raw)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Video/Game (raw)",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Video/Game (raw)/Video - Game (raw) (2026-08-28_RomVault).xml"
+   }
+  },
+  {
+   "file": "Video - Multimedia (2026-08-28_RomVault).xml",
+   "folder": "Laserdisc Supplementary/Video/Multimedia",
+   "header": {
+    "name": "Video - Multimedia",
+    "description": "",
+    "category": "Laserdisc Supplementary",
+    "version": "",
+    "date": "2026-08-28",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Laserdisc - Video - Multimedia",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Laserdisc Collection/Supplementary/Video/Multimedia",
+    "target": "Arcade/Laserdisc Collection/Supplementary/Video/Multimedia/Video - Multimedia (2026-08-28_RomVault).xml"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1750 @@
+{
+ "source": "eggmans-arcade-repository",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Arcade Repo - !README (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/!README",
+   "header": {
+    "name": "Arcade Repo - !README",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - !README",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/!README",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/!README/Arcade Repo - !README (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - ACE Amusement (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/ACE Amusement",
+   "header": {
+    "name": "Arcade Repo - ACE Amusement",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - ACE Amusement",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/ACE Amusement",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/ACE Amusement/Arcade Repo - ACE Amusement (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Adrenaline Amusements (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Adrenaline Amusements",
+   "header": {
+    "name": "Arcade Repo - Adrenaline Amusements",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Adrenaline Amusements",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Adrenaline Amusements",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Adrenaline Amusements/Arcade Repo - Adrenaline Amusements (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Advanced Amusement Machine (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Advanced Amusement Machine",
+   "header": {
+    "name": "Arcade Repo - Advanced Amusement Machine",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Advanced Amusement Machine",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Advanced Amusement Machine",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Advanced Amusement Machine/Arcade Repo - Advanced Amusement Machine (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - AmuseWorld (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/AmuseWorld",
+   "header": {
+    "name": "Arcade Repo - AmuseWorld",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - AmuseWorld",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/AmuseWorld",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/AmuseWorld/Arcade Repo - AmuseWorld (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Andamiro (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Andamiro",
+   "header": {
+    "name": "Arcade Repo - Andamiro",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Andamiro",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Andamiro",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Andamiro/Arcade Repo - Andamiro (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Arachnid (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Arachnid",
+   "header": {
+    "name": "Arcade Repo - Arachnid",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Arachnid",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Arachnid",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Arachnid/Arcade Repo - Arachnid (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Arc System Works (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Arc System Works",
+   "header": {
+    "name": "Arcade Repo - Arc System Works",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Arc System Works",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Arc System Works",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Arc System Works/Arcade Repo - Arc System Works (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Arccer (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Arccer",
+   "header": {
+    "name": "Arcade Repo - Arccer",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Arccer",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Arccer",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Arccer/Arcade Repo - Arccer (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Arika (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Arika",
+   "header": {
+    "name": "Arcade Repo - Arika",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Arika",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Arika",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Arika/Arcade Repo - Arika (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Atari (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Atari",
+   "header": {
+    "name": "Arcade Repo - Atari",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Atari",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Atari",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Atari/Arcade Repo - Atari (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Bandai Namco (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Bandai Namco",
+   "header": {
+    "name": "Arcade Repo - Bandai Namco",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Bandai Namco",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Bandai Namco",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Bandai Namco/Arcade Repo - Bandai Namco (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Bay Tek (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Bay Tek",
+   "header": {
+    "name": "Arcade Repo - Bay Tek",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Bay Tek",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Bay Tek",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Bay Tek/Arcade Repo - Bay Tek (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Betson (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Betson",
+   "header": {
+    "name": "Arcade Repo - Betson",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Betson",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Betson",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Betson/Arcade Repo - Betson (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Capcom (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Capcom",
+   "header": {
+    "name": "Arcade Repo - Capcom",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Capcom",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Capcom",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Capcom/Arcade Repo - Capcom (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Cave (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Cave",
+   "header": {
+    "name": "Arcade Repo - Cave",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Cave",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Cave",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Cave/Arcade Repo - Cave (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Chicago Gaming Company (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Chicago Gaming Company",
+   "header": {
+    "name": "Arcade Repo - Chicago Gaming Company",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Chicago Gaming Company",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Chicago Gaming Company",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Chicago Gaming Company/Arcade Repo - Chicago Gaming Company (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Coast To Coast Entertainment (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Coast To Coast Entertainment",
+   "header": {
+    "name": "Arcade Repo - Coast To Coast Entertainment",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Coast To Coast Entertainment",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Coast To Coast Entertainment",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Coast To Coast Entertainment/Arcade Repo - Coast To Coast Entertainment (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Coastal Amusements (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Coastal Amusements",
+   "header": {
+    "name": "Arcade Repo - Coastal Amusements",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Coastal Amusements",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Coastal Amusements",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Coastal Amusements/Arcade Repo - Coastal Amusements (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - CristalTec (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/CristalTec",
+   "header": {
+    "name": "Arcade Repo - CristalTec",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - CristalTec",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/CristalTec",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/CristalTec/Arcade Repo - CristalTec (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - EXAMU (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/EXAMU",
+   "header": {
+    "name": "Arcade Repo - EXAMU",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - EXAMU",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/EXAMU",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/EXAMU/Arcade Repo - EXAMU (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - F2 Systems (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/F2 Systems",
+   "header": {
+    "name": "Arcade Repo - F2 Systems",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - F2 Systems",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/F2 Systems",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/F2 Systems/Arcade Repo - F2 Systems (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Fantasy Entertainment (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Fantasy Entertainment",
+   "header": {
+    "name": "Arcade Repo - Fantasy Entertainment",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Fantasy Entertainment",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Fantasy Entertainment",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Fantasy Entertainment/Arcade Repo - Fantasy Entertainment (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - FuRyu Corp (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/FuRyu Corp",
+   "header": {
+    "name": "Arcade Repo - FuRyu Corp",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - FuRyu Corp",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/FuRyu Corp",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/FuRyu Corp/Arcade Repo - FuRyu Corp (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Gaelco (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Gaelco",
+   "header": {
+    "name": "Arcade Repo - Gaelco",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Gaelco",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Gaelco",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Gaelco/Arcade Repo - Gaelco (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - GameBox (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/GameBox",
+   "header": {
+    "name": "Arcade Repo - GameBox",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - GameBox",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/GameBox",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/GameBox/Arcade Repo - GameBox (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - GameWax (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/GameWax",
+   "header": {
+    "name": "Arcade Repo - GameWax",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - GameWax",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/GameWax",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/GameWax/Arcade Repo - GameWax (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Global VR (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Global VR",
+   "header": {
+    "name": "Arcade Repo - Global VR",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Global VR",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Global VR",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Global VR/Arcade Repo - Global VR (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Global VR VORTEK (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Global VR VORTEK",
+   "header": {
+    "name": "Arcade Repo - Global VR VORTEK",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Global VR VORTEK",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Global VR VORTEK",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Global VR VORTEK/Arcade Repo - Global VR VORTEK (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - ICE (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/ICE",
+   "header": {
+    "name": "Arcade Repo - ICE",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - ICE",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/ICE",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/ICE/Arcade Repo - ICE (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - IGS (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/IGS",
+   "header": {
+    "name": "Arcade Repo - IGS",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - IGS",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/IGS",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/IGS/Arcade Repo - IGS (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Incredible Technologies (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Incredible Technologies",
+   "header": {
+    "name": "Arcade Repo - Incredible Technologies",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Incredible Technologies",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Incredible Technologies",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Incredible Technologies/Arcade Repo - Incredible Technologies (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Konami (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Konami",
+   "header": {
+    "name": "Arcade Repo - Konami",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Konami",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami/Arcade Repo - Konami (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Konami Python 1 (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Konami Python 1",
+   "header": {
+    "name": "Arcade Repo - Konami Python 1",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Konami Python 1",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami Python 1",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami Python 1/Arcade Repo - Konami Python 1 (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Konami Rhythm (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Konami Rhythm",
+   "header": {
+    "name": "Arcade Repo - Konami Rhythm",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Konami Rhythm",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami Rhythm",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Konami Rhythm/Arcade Repo - Konami Rhythm (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - LBE Systems (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/LBE Systems",
+   "header": {
+    "name": "Arcade Repo - LBE Systems",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - LBE Systems",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/LBE Systems",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/LBE Systems/Arcade Repo - LBE Systems (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - MAME Rhythm (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/MAME Rhythm",
+   "header": {
+    "name": "Arcade Repo - MAME Rhythm",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - MAME Rhythm",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/MAME Rhythm",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/MAME Rhythm/Arcade Repo - MAME Rhythm (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Namco (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Namco",
+   "header": {
+    "name": "Arcade Repo - Namco",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Namco",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Namco",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Namco/Arcade Repo - Namco (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Neowiz MUCA (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Neowiz MUCA",
+   "header": {
+    "name": "Arcade Repo - Neowiz MUCA",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Neowiz MUCA",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Neowiz MUCA",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Neowiz MUCA/Arcade Repo - Neowiz MUCA (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Raw Thrills (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Raw Thrills",
+   "header": {
+    "name": "Arcade Repo - Raw Thrills",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Raw Thrills",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Raw Thrills",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Raw Thrills/Arcade Repo - Raw Thrills (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Sega (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Sega",
+   "header": {
+    "name": "Arcade Repo - Sega",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Sega",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Sega",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Sega/Arcade Repo - Sega (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Taito (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Taito",
+   "header": {
+    "name": "Arcade Repo - Taito",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Taito",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Taito",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Taito/Arcade Repo - Taito (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Team Play (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Team Play",
+   "header": {
+    "name": "Arcade Repo - Team Play",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Team Play",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Team Play",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Team Play/Arcade Repo - Team Play (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Touchscreen (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Touchscreen",
+   "header": {
+    "name": "Arcade Repo - Touchscreen",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Touchscreen",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Touchscreen",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Touchscreen/Arcade Repo - Touchscreen (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Triotech Amusement (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Triotech Amusement",
+   "header": {
+    "name": "Arcade Repo - Triotech Amusement",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Triotech Amusement",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Triotech Amusement",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Triotech Amusement/Arcade Repo - Triotech Amusement (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Tsunami Visual Technologies (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Tsunami Visual Technologies",
+   "header": {
+    "name": "Arcade Repo - Tsunami Visual Technologies",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Tsunami Visual Technologies",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Tsunami Visual Technologies",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Tsunami Visual Technologies/Arcade Repo - Tsunami Visual Technologies (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - UNIS Technology (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/UNIS Technology",
+   "header": {
+    "name": "Arcade Repo - UNIS Technology",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - UNIS Technology",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/UNIS Technology",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/UNIS Technology/Arcade Repo - UNIS Technology (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Ultracade (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Ultracade",
+   "header": {
+    "name": "Arcade Repo - Ultracade",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Ultracade",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Ultracade",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Ultracade/Arcade Repo - Ultracade (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Uniana (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Uniana",
+   "header": {
+    "name": "Arcade Repo - Uniana",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Uniana",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Uniana",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Uniana/Arcade Repo - Uniana (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Various PC-based (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Various PC-based",
+   "header": {
+    "name": "Arcade Repo - Various PC-based",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Various PC-based",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Various PC-based",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Various PC-based/Arcade Repo - Various PC-based (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Virtuality (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Virtuality",
+   "header": {
+    "name": "Arcade Repo - Virtuality",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Virtuality",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Virtuality",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Virtuality/Arcade Repo - Virtuality (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - Wahlap (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/Wahlap",
+   "header": {
+    "name": "Arcade Repo - Wahlap",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - Wahlap",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/Wahlap",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/Wahlap/Arcade Repo - Wahlap (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo - exA-Arcadia (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo/exA-Arcadia",
+   "header": {
+    "name": "Arcade Repo - exA-Arcadia",
+    "description": "",
+    "category": "Eggman's Arcade Repository",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository<",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo - exA-Arcadia",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo/exA-Arcadia",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo/exA-Arcadia/Arcade Repo - exA-Arcadia (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Comp - PC Collections (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Comp/PC Collections",
+   "header": {
+    "name": "Arcade Repo Comp - PC Collections",
+    "description": "",
+    "category": "Arcade Repo Complementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Comp - PC Collections",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Collections",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Collections/Arcade Repo Comp - PC Collections (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Comp - PC Related Games (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Comp/PC Related Games",
+   "header": {
+    "name": "Arcade Repo Comp - PC Related Games",
+    "description": "",
+    "category": "Arcade Repo Complementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Comp - PC Related Games",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Related Games",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Related Games/Arcade Repo Comp - PC Related Games (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Comp - PC Related Rhythm (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Comp/PC Related Rhythm",
+   "header": {
+    "name": "Arcade Repo Comp - PC Related Rhythm",
+    "description": "",
+    "category": "Arcade Repo Complementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Comp - PC Related Rhythm",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Related Rhythm",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/PC Related Rhythm/Arcade Repo Comp - PC Related Rhythm (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Comp - Various PC-based (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Comp/Various PC-based",
+   "header": {
+    "name": "Arcade Repo Comp - Various PC-based",
+    "description": "",
+    "category": "Arcade Repo Complementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Comp - Various PC-based",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/Various PC-based",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Comp/Various PC-based/Arcade Repo Comp - Various PC-based (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - AI Standalones (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/AI Standalones",
+   "header": {
+    "name": "Arcade Repo Supp - AI Standalones",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - AI Standalones",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/AI Standalones",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/AI Standalones/Arcade Repo Supp - AI Standalones (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - AmuseWorld (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/AmuseWorld",
+   "header": {
+    "name": "Arcade Repo Supp - AmuseWorld",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - AmuseWorld",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/AmuseWorld",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/AmuseWorld/Arcade Repo Supp - AmuseWorld (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Andamiro (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Andamiro",
+   "header": {
+    "name": "Arcade Repo Supp - Andamiro",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Andamiro",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Andamiro",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Andamiro/Arcade Repo Supp - Andamiro (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Apple (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Apple",
+   "header": {
+    "name": "Arcade Repo Supp - Apple",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Apple",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Apple",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Apple/Arcade Repo Supp - Apple (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Bandai Namco (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Bandai Namco",
+   "header": {
+    "name": "Arcade Repo Supp - Bandai Namco",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Bandai Namco",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Bandai Namco",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Bandai Namco/Arcade Repo Supp - Bandai Namco (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Chuck E Cheese (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Chuck E Cheese",
+   "header": {
+    "name": "Arcade Repo Supp - Chuck E Cheese",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Chuck E Cheese",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Chuck E Cheese",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Chuck E Cheese/Arcade Repo Supp - Chuck E Cheese (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - ICE (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/ICE",
+   "header": {
+    "name": "Arcade Repo Supp - ICE",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - ICE",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/ICE",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/ICE/Arcade Repo Supp - ICE (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Incredible Technologies (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Incredible Technologies",
+   "header": {
+    "name": "Arcade Repo Supp - Incredible Technologies",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Incredible Technologies",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Incredible Technologies",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Incredible Technologies/Arcade Repo Supp - Incredible Technologies (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Konami (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Konami",
+   "header": {
+    "name": "Arcade Repo Supp - Konami",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Konami",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Konami",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Konami/Arcade Repo Supp - Konami (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Konami Rhythm (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Konami Rhythm",
+   "header": {
+    "name": "Arcade Repo Supp - Konami Rhythm",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Konami Rhythm",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Konami Rhythm",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Konami Rhythm/Arcade Repo Supp - Konami Rhythm (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - LBE Systems (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/LBE Systems",
+   "header": {
+    "name": "Arcade Repo Supp - LBE Systems",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - LBE Systems",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/LBE Systems",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/LBE Systems/Arcade Repo Supp - LBE Systems (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Namco (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Namco",
+   "header": {
+    "name": "Arcade Repo Supp - Namco",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Namco",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Namco",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Namco/Arcade Repo Supp - Namco (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Raw Thrills (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Raw Thrills",
+   "header": {
+    "name": "Arcade Repo Supp - Raw Thrills",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Raw Thrills",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Raw Thrills",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Raw Thrills/Arcade Repo Supp - Raw Thrills (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Sega (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Sega",
+   "header": {
+    "name": "Arcade Repo Supp - Sega",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Sega",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Sega",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Sega/Arcade Repo Supp - Sega (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Taito (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Taito",
+   "header": {
+    "name": "Arcade Repo Supp - Taito",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Taito",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Taito",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Taito/Arcade Repo Supp - Taito (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - Touchscreen (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/Touchscreen",
+   "header": {
+    "name": "Arcade Repo Supp - Touchscreen",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - Touchscreen",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Touchscreen",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/Touchscreen/Arcade Repo Supp - Touchscreen (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - _Artworks (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/_Artworks",
+   "header": {
+    "name": "Arcade Repo Supp - _Artworks",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - _Artworks",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Artworks",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Artworks/Arcade Repo Supp - _Artworks (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - _Loaders (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/_Loaders",
+   "header": {
+    "name": "Arcade Repo Supp - _Loaders",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - _Loaders",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Loaders",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Loaders/Arcade Repo Supp - _Loaders (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - _Patches (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/_Patches",
+   "header": {
+    "name": "Arcade Repo Supp - _Patches",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - _Patches",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Patches",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Patches/Arcade Repo Supp - _Patches (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - _TeknoParrot (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/_TeknoParrot",
+   "header": {
+    "name": "Arcade Repo Supp - _TeknoParrot",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - _TeknoParrot",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_TeknoParrot",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_TeknoParrot/Arcade Repo Supp - _TeknoParrot (2026-12-07_RomVault).xml"
+   }
+  },
+  {
+   "file": "Arcade Repo Supp - _Utilities (2026-12-07_RomVault).xml",
+   "folder": "Arcade Repo Supp/_Utilities",
+   "header": {
+    "name": "Arcade Repo Supp - _Utilities",
+    "description": "",
+    "category": "Arcade Repo Supplementary",
+    "version": "",
+    "date": "2026-12-07",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Eggmans-Arcade-Repository",
+    "homepage": "https://github.com/Eggmansworld",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Arcade Repo Supp - _Utilities",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Utilities",
+    "target": "Arcade/Eggman Arcade Repository/Arcade Repo Supp/_Utilities/Arcade Repo Supp - _Utilities (2026-12-07_RomVault).xml"
+   }
+  }
+ ]
+}

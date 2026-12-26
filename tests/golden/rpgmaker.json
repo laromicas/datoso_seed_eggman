@@ -1,0 +1,54 @@
+{
+ "source": "rpgmaker",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "RPG Maker Archive (2025-08-01_RomVault).dat",
+   "header": {
+    "name": "RPG Maker Archive",
+    "category": "Computer",
+    "version": "",
+    "date": "2025-08-01",
+    "author": "Eggman",
+    "comment": "Site mirror of rmn.rmarchiv.de. It's not 100% perfect as there were a small number of bad links and also some bad/corrupt archives on the site. All archives were deduped and tested to ensure they were not passworded or corrupt. This dat uses RomVault's 'Mixed (Archive as File)' archive type as of v3.7.3. This setting is pre-enabled in this dat so you do not need to change any Dat Rules settings before scanning and fixing. If you have any questions about this feature, visit RomVault's Discord (https://discord.gg/fVJQPA8)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "RPG Maker Archive",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/RPG Maker Archive",
+    "target": "Computer/IBM/RPG Maker Archive/RPG Maker Archive (2025-08-01_RomVault).dat"
+   }
+  }
+ ]
+}

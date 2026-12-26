@@ -1,0 +1,54 @@
+{
+ "source": "ipodclickwheel",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "iPod Clickwheel Games Preservation Project (R16) (2025-10-08_RomVault).dat",
+   "header": {
+    "name": "iPod Clickwheel Games Preservation Project",
+    "description": "",
+    "category": "Handhelds",
+    "version": "Release 16",
+    "date": "2025-10-08",
+    "author": "OlsroFR (dat by Eggman)",
+    "homepage": "https://github.com/Olsro/ipodclickwheelgamespreservationproject",
+    "url": "https://archive.org/details/icgpp",
+    "comment": "Standard datfile"
+   },
+   "name": "iPod Clickwheel Games Preservation Project",
+   "seed": "eggman",
+   "expected": {
+    "path": "Mobile/Apple/ipod",
+    "target": "Mobile/Apple/ipod/iPod Clickwheel Games Preservation Project (R16) (2025-10-08_RomVault).dat"
+   }
+  }
+ ]
+}

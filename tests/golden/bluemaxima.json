@@ -1,0 +1,170 @@
+{
+ "source": "bluemaxima",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "BlueMaxima.org Collection README (2025-10-18_RomVault).dat",
+   "folder": "!README",
+   "header": {
+    "name": "BlueMaxima.org Collection README",
+    "category": "Computer",
+    "date": "2022-10-18",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://flashpointarchive.org/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "BlueMaxima.org Collection README",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/!README",
+    "target": "Web/Flash/!README/BlueMaxima.org Collection README (2025-10-18_RomVault).dat"
+   }
+  },
+  {
+   "file": "Flashpoint Archive - Rollbacks (2022-09-07_RomVault).dat",
+   "folder": "Flashpoint/Flashpoint Rollbacks",
+   "header": {
+    "name": "Flashpoint Rollbacks (incl Banned Content)",
+    "description": "",
+    "category": "Computer",
+    "date": "2022-09-07",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://flashpointarchive.org/",
+    "url": "https://github.com/Eggmansworld/Datfiles"
+   },
+   "name": "Flashpoint Rollbacks (incl Banned Content)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/Flashpoint/Flashpoint Rollbacks",
+    "target": "Web/Flash/Flashpoint/Flashpoint Rollbacks/Flashpoint Archive - Rollbacks (2022-09-07_RomVault).dat"
+   }
+  },
+  {
+   "file": "Flashpoint Ultimate 14 (2025-08-30_RomVault).dat",
+   "folder": "Flashpoint/Flashpoint Ultimate 14",
+   "header": {
+    "name": "Flashpoint Ultimate 14",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "date": "2025-08-30",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://flashpointarchive.org/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "These files are exactly as-downloaded from the Flashpoint torrent, nothing changed or modified.",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Flashpoint Ultimate 14",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/Flashpoint/Flashpoint Ultimate 14",
+    "target": "Web/Flash/Flashpoint/Flashpoint Ultimate 14/Flashpoint Ultimate 14 (2025-08-30_RomVault).dat"
+   }
+  },
+  {
+   "file": "Kahvibreak (2022-02-20_RomVault).dat",
+   "folder": "Kahvibreak",
+   "header": {
+    "name": "Kahvibreak Collection",
+    "description": "",
+    "category": "Mobile",
+    "date": "2022-02-20",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://bluemaxima.org/kahvibreak/",
+    "url": "https://github.com/Eggmansworld/Datfiles"
+   },
+   "name": "Kahvibreak Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Mobile/Sun/J2ME/Kahvibreak",
+    "target": "Mobile/Sun/J2ME/Kahvibreak/Kahvibreak (2022-02-20_RomVault).dat"
+   }
+  },
+  {
+   "file": "Newgrounds Auditorium (2018-07-16_RomVault).dat",
+   "folder": "Newgrounds Auditorium",
+   "header": {
+    "name": "Newgrounds Auditorium",
+    "category": "Multi",
+    "date": "2018-07-16",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "homepage": "https://bluemaxima.org/auditorium/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Newgrounds Auditorium",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/Newgrounds Auditorium",
+    "target": "Web/Flash/Newgrounds Auditorium/Newgrounds Auditorium (2018-07-16_RomVault).dat"
+   }
+  },
+  {
+   "file": "Voyager - A Text Adventure Collection (v0.3) (2024-02-26_RomVault).dat",
+   "folder": "Voyager",
+   "header": {
+    "name": "Voyager Text Adventure Collection",
+    "description": "",
+    "category": "Computer",
+    "date": "2024-02-26",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://bluemaxima.org/voyager/",
+    "url": "https://github.com/Eggmansworld/Datfiles"
+   },
+   "name": "Voyager Text Adventure Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/Voyager",
+    "target": "Web/Flash/Voyager/Voyager - A Text Adventure Collection (v0.3) (2024-02-26_RomVault).dat"
+   }
+  },
+  {
+   "file": "instance_archive(); (2021-10-15_RomVault).dat",
+   "folder": "instance_archive();",
+   "header": {
+    "name": "instance_archive();",
+    "description": "",
+    "category": "Computer",
+    "date": "2021-10-15",
+    "author": "BlueMaxima.org (dat by Eggman)",
+    "website": "https://bluemaxima.org/instance_archive/",
+    "url": "https://github.com/Eggmansworld/Datfiles"
+   },
+   "name": "instance_archive();",
+   "seed": "eggman",
+   "expected": {
+    "path": "Web/Flash/instance_archive();",
+    "target": "Web/Flash/instance_archive();/instance_archive(); (2021-10-15_RomVault).dat"
+   }
+  }
+ ]
+}
