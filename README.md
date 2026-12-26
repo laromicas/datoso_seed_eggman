@@ -22,9 +22,10 @@ Fetching is incremental: assets already in the seed's `backup/` folder are not d
 full download). GitHub limits unauthenticated API calls to 60 per hour.
 
 Pick the collections with `-do/--download` (config `EGGMAN.download`). The default is
-`teknoparrot,fruitmachines,linuxloader,segaalldotnet`. The others are `arcadeambience`, `bluemaxima`, `c64ultimatetape`,
+`teknoparrot,fruitmachines,linuxloader`. The others are `arcadeambience`, `bluemaxima`, `c64ultimatetape`,
 `digitoxin`, `eggmans-arcade-repository`, `exo`, `goodtools`, `hvsc`, `ipodclickwheel`, `laserdisc`, `pcsx2x6`,
-`pinballpc`, `projectegg`, `rpgmaker`, `sharpx68000`, `touhou` and `vic20ultimatetape`; `all` takes everything.
+`pinballpc`, `projectegg`, `rpgmaker`, `segaalldotnet`, `sharpx68000`, `touhou` and `vic20ultimatetape`; `all` takes everything.
+`segaalldotnet` is abandoned: its files are now in `eggmans-arcade-repository`.
 A collection that is not chosen is not downloaded or processed; its old DATs stay.
 
 If you already have these DATs in your DatRoot, run `datoso import` first, so that new versions replace the old ones.

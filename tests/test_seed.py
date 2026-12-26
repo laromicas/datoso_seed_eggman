@@ -14,6 +14,7 @@ from datoso_seed_eggman.seed import COLLECTIONS, DEFAULT, SEED, fruit_root
 
 TESTS = Path(__file__).parent
 FETCH = TESTS / 'fixtures' / 'fetch'
+WITH_SEGA = f'{DEFAULT},segaalldotnet'
 
 
 def test_definition():
@@ -25,7 +26,7 @@ def test_golden(update_golden):
 
 
 def test_run(tmp_path):
-    run = run_offline(SEED, FETCH, tmp_path)
+    run = run_offline(SEED, FETCH, tmp_path, {('EGGMAN', 'download'): WITH_SEGA})
     assert (run.fetched.result, run.processed.exit_code) == ('ok', 0)
     assert run.placed == [
         'Arcade/Fruit/EggmanPrivate/!README/!README (2026-12-07_RomVault).xml',
@@ -38,6 +39,12 @@ def test_run(tmp_path):
         'Arcade/TeknoParrot/TeknoParrot Collection/TeknoParrot Collection (2026-12-13_RomVault).dat',
         'Arcade/TeknoParrot/TeknoParrot Supplementary/TeknoParrot Supplementary (2026-11-24_RomVault).dat',
     ]
+
+
+def test_the_abandoned_collection_is_not_in_the_default(tmp_path):
+    run = run_offline(SEED, FETCH, tmp_path)
+    assert run.placed
+    assert not [path for path in (*run.placed, *run.downloaded) if 'ALL.Net' in path]
 
 
 def test_the_texts_are_exported(tmp_path):
@@ -66,7 +73,7 @@ def test_a_second_fetch_extracts_nothing(site):
     for answer in answers:
         answer['headers'] = {'ETag': answer['url']}
     first, second = run(), run()
-    assert second.fetched.coverage.same >= {'teknoparrot', 'fruitmachines', 'linuxloader', 'segaalldotnet'}
+    assert second.fetched.coverage.same >= {'teknoparrot', 'fruitmachines', 'linuxloader'}
     assert (second.downloaded, second.fetched.changed) == (first.downloaded, False)
 
 
