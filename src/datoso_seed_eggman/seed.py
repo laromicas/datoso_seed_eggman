@@ -31,12 +31,11 @@ LATEST = {  # folder: the collections with a repository of their own
     'fruitmachines': f'{SITE}/Fruit_Machines-The-Private-Collection/releases/latest',
 }
 FRUIT_MACHINES = 'EggmanFruitMachines'  # its zip has no top folder
-SEGA = 'segaalldotnet'  # its zip has a folder for each DAT
+SEGA = 'segaalldotnet'  # its zip has a folder for each DAT; abandoned: its files are now in the Arcade Repository
 DATS = ('.dat', '.xml')
 WORKERS = 3
 DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
 GOOD_VERSION = re.compile(r' v\d[\w.]*')
-DEFAULT = 'teknoparrot,fruitmachines,linuxloader'
 ALL = 'all'
 TOUHOU = 'Touhou Project Collection'
 LASERDISC = (r'^(!README|Ares|Daphne(4K|AI)?|Hypseus Singe.*|Amiga Genlock Project|MAME|Ports|Standalone'
@@ -95,7 +94,7 @@ def fruit_root(path: Path) -> Path:
 
 
 def chosen(settings: SeedSettings) -> set[str] | None:
-    """Return the collections of ``EGGMAN.download``; ``None``: all."""
+    """Return the collections of ``EGGMAN.download``; ``None``: all, also the abandoned one."""
     names = {one.strip().lower() for one in (settings.get('download') or DEFAULT).split(',')} - {''}
     return None if ALL in names else names
 
@@ -224,6 +223,7 @@ SOURCES = (
     }.items()),
 )
 COLLECTIONS = tuple(source.folder for source in SOURCES)
+DEFAULT = ','.join(one for one in COLLECTIONS if one != SEGA)
 
 
 def sources(settings: SeedSettings) -> tuple[Source, ...]:
@@ -274,7 +274,7 @@ SEED = SeedDefinition(
     ),
     options=(
         SeedOption('-do', '--download', kind=list, choices=(*COLLECTIONS, ALL), config='download',
-                   help='Collections to download and process'),
+                   help=f'Collections to download and process; the default is all but {SEGA}, which is abandoned'),
     ),
     exports=(Export('Extras', 'extras/**/*'),),
     backup='files',

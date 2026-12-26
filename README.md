@@ -21,11 +21,13 @@ The GitHub release assets of:
 Fetching is incremental: assets already in the seed's `backup/` folder are not downloaded again (delete it to force a
 full download). GitHub limits unauthenticated API calls to 60 per hour.
 
-Pick the collections with `-do/--download` (config `EGGMAN.download`). The default is
-`teknoparrot,fruitmachines,linuxloader`. The others are `arcadeambience`, `bluemaxima`, `c64ultimatetape`,
-`digitoxin`, `eggmans-arcade-repository`, `exo`, `goodtools`, `hvsc`, `ipodclickwheel`, `laserdisc`, `pcsx2x6`,
-`pinballpc`, `projectegg`, `rpgmaker`, `segaalldotnet`, `sharpx68000`, `touhou` and `vic20ultimatetape`; `all` takes everything.
-`segaalldotnet` is abandoned: its files are now in `eggmans-arcade-repository`.
+Pick the collections with `-do/--download` (config `EGGMAN.download`). The default is every
+collection but `segaalldotnet`: `arcadeambience`, `bluemaxima`, `c64ultimatetape`, `digitoxin`,
+`eggmans-arcade-repository`, `exo`, `fruitmachines`, `goodtools`, `hvsc`, `ipodclickwheel`, `laserdisc`, `linuxloader`,
+`pcsx2x6`, `pinballpc`, `projectegg`, `rpgmaker`, `sharpx68000`, `teknoparrot`, `touhou` and `vic20ultimatetape`.
+`segaalldotnet` is abandoned: its files are now in `eggmans-arcade-repository`. `all` takes it too.
+The DATs of all of them need about 5 GB. To take only what you want:
+`datoso config --set EGGMAN.download teknoparrot,fruitmachines,linuxloader --yes`.
 A collection that is not chosen is not downloaded or processed; its old DATs stay.
 
 If you already have these DATs in your DatRoot, run `datoso import` first, so that new versions replace the old ones.
