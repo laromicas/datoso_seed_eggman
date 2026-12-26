@@ -1,0 +1,665 @@
+{
+ "source": "touhou",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "!README (2026-05-29_RomVault).dat",
+   "folder": "!README",
+   "header": {
+    "name": "!README",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - !README",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/!README",
+    "target": "Computer/IBM/Touhou Project Collection/!README/!README (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Community Content (2025-05-28_RomVault).dat",
+   "folder": "Community Content",
+   "header": {
+    "name": "Community Content",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Community Content",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Community Content",
+    "target": "Computer/IBM/Touhou Project Collection/Community Content/Community Content (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Action + Platforming - 2.5D + 3D (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/Action + Platforming/2.5D + 3D",
+   "header": {
+    "name": "Fan Content - Games - Action + Platforming - 2.5D + 3D",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Action + Platforming - 2.5D + 3D",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Action + Platforming/2.5D + 3D",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Action + Platforming/2.5D + 3D/Fan Content - Games - Action + Platforming - 2.5D + 3D (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Action + Platforming - 2D (2025-08-31_RomVault).dat",
+   "folder": "Fan Content/Games/Action + Platforming/2D",
+   "header": {
+    "name": "Fan Content - Games - Action + Platforming - 2D",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-08-31",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Action + Platforming - 2D",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Action + Platforming/2D",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Action + Platforming/2D/Fan Content - Games - Action + Platforming - 2D (2025-08-31_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Fighting (2025-08-31_RomVault).dat",
+   "folder": "Fan Content/Games/Fighting",
+   "header": {
+    "name": "Fan Content - Games - Fighting",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-08-31",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Fighting",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Fighting",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Fighting/Fan Content - Games - Fighting (2025-08-31_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Miscellaneous (2026-05-29_RomVault).dat",
+   "folder": "Fan Content/Games/Miscellaneous",
+   "header": {
+    "name": "Fan Content - Games - Miscellaneous",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2026-05-29",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Miscellaneous",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Miscellaneous",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Miscellaneous/Fan Content - Games - Miscellaneous (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Puzzle + Logic (2025-08-31_RomVault).dat",
+   "folder": "Fan Content/Games/Puzzle + Logic",
+   "header": {
+    "name": "Fan Content - Games - Puzzle + Logic",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-08-31",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Puzzle + Logic",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Puzzle + Logic",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Puzzle + Logic/Fan Content - Games - Puzzle + Logic (2025-08-31_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - RPG + RTS + SRPG - [RPG] (2025-07-28_RomVault).dat",
+   "folder": "Fan Content/Games/RPG + RTS + SRPG/[RPG]",
+   "header": {
+    "name": "Fan Content - Games - RPG + RTS + SRPG - [RPG]",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-28",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - RPG + RTS + SRPG - [RPG]",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[RPG]",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[RPG]/Fan Content - Games - RPG + RTS + SRPG - [RPG] (2025-07-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - RPG + RTS + SRPG - [RTS] (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/RPG + RTS + SRPG/[RTS]",
+   "header": {
+    "name": "Fan Content - Games - RPG + RTS + SRPG - [RTS]",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - RPG + RTS + SRPG - [RTS]",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[RTS]",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[RTS]/Fan Content - Games - RPG + RTS + SRPG - [RTS] (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - RPG + RTS + SRPG - [SRPG] (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/RPG + RTS + SRPG/[SRPG]",
+   "header": {
+    "name": "Fan Content - Games - RPG + RTS + SRPG - [SRPG]",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - RPG + RTS + SRPG - [SRPG]",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[SRPG]",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/RPG + RTS + SRPG/[SRPG]/Fan Content - Games - RPG + RTS + SRPG - [SRPG] (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Rhythm (2026-05-29_RomVault).dat",
+   "folder": "Fan Content/Games/Rhythm",
+   "header": {
+    "name": "Fan Content - Games - Rhythm",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2026-05-29",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Rhythm",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Rhythm",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Rhythm/Fan Content - Games - Rhythm (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Shooting - 2.5D + 3D (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/Shooting/2.5D + 3D",
+   "header": {
+    "name": "Fan Content - Games - Shooting - 2.5D + 3D",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Shooting - 2.5D + 3D",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2.5D + 3D",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2.5D + 3D/Fan Content - Games - Shooting - 2.5D + 3D (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Shooting - 2D Danmakufu (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/Shooting/2D Danmakufu",
+   "header": {
+    "name": "Fan Content - Games - Shooting - 2D Danmakufu",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Shooting - 2D Danmakufu",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2D Danmakufu",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2D Danmakufu/Fan Content - Games - Shooting - 2D Danmakufu (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Shooting - 2D Others (2025-09-01_RomVault).dat",
+   "folder": "Fan Content/Games/Shooting/2D Others",
+   "header": {
+    "name": "Fan Content - Games - Shooting - 2D Others",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-09-01",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Shooting - 2D Others",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2D Others",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Shooting/2D Others/Fan Content - Games - Shooting - 2D Others (2025-09-01_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Touhou Flash Project (2025-06-08_RomVault).dat",
+   "folder": "Fan Content/Games/Touhou Flash Project",
+   "header": {
+    "name": "Fan Content - Games - Touhou Flash Project",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-06-08",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Touhou Flash Project",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Touhou Flash Project",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Touhou Flash Project/Fan Content - Games - Touhou Flash Project (2025-06-08_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Games - Visual Novels (2025-07-27_RomVault).dat",
+   "folder": "Fan Content/Games/Visual Novels",
+   "header": {
+    "name": "Fan Content - Games - Visual Novels",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Games - Visual Novels",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Visual Novels",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Games/Visual Novels/Fan Content - Games - Visual Novels (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Images (2025-05-28_RomVault).dat",
+   "folder": "Fan Content/Images",
+   "header": {
+    "name": "Fan Content - Images",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-11-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Images",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Images",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Images/Fan Content - Images (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Music (2025-06-08_RomVault).dat",
+   "folder": "Fan Content/Music",
+   "header": {
+    "name": "Fan Content - Music",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-06-08",
+    "author": "Eggman, cybernoid64, therion23",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Music",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Music",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Music/Fan Content - Music (2025-06-08_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Print Works (2025-05-28_RomVault).dat",
+   "folder": "Fan Content/Print Works",
+   "header": {
+    "name": "Fan Content - Print Works",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Print Works",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Print Works",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Print Works/Fan Content - Print Works (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Fan Content - Utilities (2025-05-28_RomVault).dat",
+   "folder": "Fan Content/Utilities",
+   "header": {
+    "name": "Fan Content - Utilities",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Fan Content - Utilities",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Fan Content/Utilities",
+    "target": "Computer/IBM/Touhou Project Collection/Fan Content/Utilities/Fan Content - Utilities (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Games (2026-05-29_RomVault).dat",
+   "folder": "Official Content/Games",
+   "header": {
+    "name": "Official Content - Games",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Games",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Games",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Games/Official Content - Games (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Music - Akyuu's Untouched Score (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Music/Akyuu's Untouched Score",
+   "header": {
+    "name": "Official Content - Music - Akyuu's Untouched Score",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Music - Akyuu's Untouched Score",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Music/Akyuu's Untouched Score",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Music/Akyuu's Untouched Score/Official Content - Music - Akyuu's Untouched Score (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Music - Official OSTs (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Music/Official OSTs",
+   "header": {
+    "name": "Official Content - Music - Official OSTs",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Music - Official OSTs",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Music/Official OSTs",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Music/Official OSTs/Official Content - Music - Official OSTs (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Music - Other (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Music/Other",
+   "header": {
+    "name": "Official Content - Music - Other",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Music - Other",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Music/Other",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Music/Other/Official Content - Music - Other (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Music - Print Works CDs (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Music/Print Works CDs",
+   "header": {
+    "name": "Official Content - Music - Print Works CDs",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Music - Print Works CDs",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Music/Print Works CDs",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Music/Print Works CDs/Official Content - Music - Print Works CDs (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Music - ZUN's Music Collection (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Music/ZUN's Music Collection",
+   "header": {
+    "name": "Official Content - Music - ZUN's Music Collection",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Music - ZUN's Music Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Music/ZUN's Music Collection",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Music/ZUN's Music Collection/Official Content - Music - ZUN's Music Collection (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Official Content - Print Works (2025-05-28_RomVault).dat",
+   "folder": "Official Content/Print Works",
+   "header": {
+    "name": "Official Content - Print Works",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-05-28",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Official Content - Print Works",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Official Content/Print Works",
+    "target": "Computer/IBM/Touhou Project Collection/Official Content/Print Works/Official Content - Print Works (2025-05-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "Other Content (2025-07-27_RomVault).dat",
+   "folder": "Other Content",
+   "header": {
+    "name": "Other Content",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2025-07-27",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Other Content",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Other Content",
+    "target": "Computer/IBM/Touhou Project Collection/Other Content/Other Content (2025-07-27_RomVault).dat"
+   }
+  },
+  {
+   "file": "Other Platforms - Nintendo DS (2026-05-29_RomVault).dat",
+   "folder": "Other Platforms/Nintendo DS",
+   "header": {
+    "name": "Other Platforms - Nintendo DS",
+    "description": "Touhou Project Collection",
+    "category": "Handhelds",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Touhou - Other Platforms - Nintendo DS",
+   "seed": "eggman",
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo DS/Touhou Project Collection",
+    "target": "Consoles/Nintendo/Nintendo DS/Touhou Project Collection/Other Platforms - Nintendo DS (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Other Platforms - Nintendo Switch (2026-05-29_RomVault).dat",
+   "folder": "Other Platforms/Nintendo Switch",
+   "header": {
+    "name": "Other Platforms - Nintendo Switch",
+    "description": "Touhou Project Collection",
+    "category": "Handhelds",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "All NSP files are in Standard NSP format",
+    "romvault": ""
+   },
+   "name": "Touhou - Other Platforms - Nintendo Switch",
+   "seed": "eggman",
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo Switch/Touhou Project Collection",
+    "target": "Consoles/Nintendo/Nintendo Switch/Touhou Project Collection/Other Platforms - Nintendo Switch (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Other Platforms - Sony PSP (2025-08-31_RomVault).dat",
+   "folder": "Other Platforms/Sony PSP",
+   "header": {
+    "name": "Other Platforms - Sony PSP",
+    "description": "Touhou Project Collection",
+    "category": "Handhelds",
+    "date": "2025-08-31",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Touhou - Other Platforms - Sony PSP",
+   "seed": "eggman",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/Touhou Project Collection",
+    "target": "Consoles/Sony/PlayStation Portable/Touhou Project Collection/Other Platforms - Sony PSP (2025-08-31_RomVault).dat"
+   }
+  },
+  {
+   "file": "Other Platforms - Windows PC (2026-05-29_RomVault).dat",
+   "folder": "Other Platforms/Windows PC",
+   "header": {
+    "name": "Other Platforms - Windows PC",
+    "description": "Touhou Project Collection",
+    "category": "Windows",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Touhou - Other Platforms - Windows PC",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Other Platforms/Windows PC",
+    "target": "Computer/IBM/Touhou Project Collection/Other Platforms/Windows PC/Other Platforms - Windows PC (2026-05-29_RomVault).dat"
+   }
+  },
+  {
+   "file": "Tools (2026-05-29_RomVault).dat",
+   "folder": "Tools",
+   "header": {
+    "name": "Tools",
+    "description": "Touhou Project Collection",
+    "category": "Computer",
+    "date": "2026-05-29",
+    "author": "Eggman",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": ""
+   },
+   "name": "Touhou - Tools",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/Touhou Project Collection/Tools",
+    "target": "Computer/IBM/Touhou Project Collection/Tools/Tools (2026-05-29_RomVault).dat"
+   }
+  }
+ ]
+}

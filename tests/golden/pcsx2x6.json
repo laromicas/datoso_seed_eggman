@@ -1,0 +1,56 @@
+{
+ "source": "pcsx2x6",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "PCSX2x6 Arcade Collection (2026-06-30_RomVault).dat",
+   "header": {
+    "name": "PCSX2x6 Arcade Collection",
+    "description": "",
+    "category": "Arcade",
+    "version": "",
+    "date": "2026-06-30",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://github.com/PS2Homebrew-arcade/pcsx2x6",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "PCSX2x6 Arcade Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Arcade/Namco/System 246/pcsx2x6",
+    "target": "Arcade/Namco/System 246/pcsx2x6/PCSX2x6 Arcade Collection (2026-06-30_RomVault).dat"
+   }
+  }
+ ]
+}

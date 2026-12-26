@@ -1,0 +1,72 @@
+{
+ "source": "sharpx68000",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Jouyou X68000 (English-ASCII) (2026-09-19_RomVault).xml",
+   "folder": "Jouyou X68000 (English-ASCII)",
+   "header": {
+    "name": "Jouyou X68000 (English-ASCII)",
+    "description": "Sharp X68000 Preservation Project",
+    "date": "2026-09-19",
+    "version": "2026-09-19",
+    "author": "et alia (dat by Eggman)",
+    "homepage": "mijet.eludevisibility.org",
+    "url": "https://mijet.eludevisibility.org/Preservation/"
+   },
+   "name": "Jouyou X68000 (English-ASCII)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/Sharp/X68000/Eggman/Jouyou X68000 (English-ASCII)",
+    "target": "Computer/Sharp/X68000/Eggman/Jouyou X68000 (English-ASCII)/Jouyou X68000 (English-ASCII) (2026-09-19_RomVault).xml"
+   }
+  },
+  {
+   "file": "Pristine X68000 (English-ASCII) (2026-09-19_RomVault).xml",
+   "folder": "Pristine X68000 (English-ASCII)",
+   "header": {
+    "name": "Pristine X68000 (English-ASCII)",
+    "description": "Sharp X68000 Preservation Project",
+    "date": "2026-09-19",
+    "version": "2026-09-19",
+    "author": "et alia (dat by Eggman)",
+    "homepage": "mijet.eludevisibility.org",
+    "url": "https://mijet.eludevisibility.org/Preservation/"
+   },
+   "name": "Pristine X68000 (English-ASCII)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/Sharp/X68000/Eggman/Pristine X68000 (English-ASCII)",
+    "target": "Computer/Sharp/X68000/Eggman/Pristine X68000 (English-ASCII)/Pristine X68000 (English-ASCII) (2026-09-19_RomVault).xml"
+   }
+  }
+ ]
+}

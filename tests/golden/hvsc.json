@@ -1,0 +1,53 @@
+{
+ "source": "hvsc",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "High Voltage SID Collection Update 85 (2026-06-28_RomVault).dat",
+   "header": {
+    "name": "High Voltage SID Collection",
+    "date": "2026-06-28",
+    "version": "Update 85",
+    "author": "HVSC Team (dat by Eggman)",
+    "url": "https://www.hvsc.c64.org/",
+    "homepage": "https://github.com/Eggmansworld/Datfiles",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "High Voltage SID Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/Audio/High Voltage SID Collection",
+    "target": "Other/Audio/High Voltage SID Collection/High Voltage SID Collection Update 85 (2026-06-28_RomVault).dat"
+   }
+  }
+ ]
+}

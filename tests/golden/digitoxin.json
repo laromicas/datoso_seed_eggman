@@ -1,0 +1,2190 @@
+{
+ "source": "digitoxin",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Digitoxin's PC Game Preservation Project Extras (2026-11-05_RomVault).xml",
+   "folder": "!Extras",
+   "header": {
+    "name": "!Extras",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-11-05",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - !Extras",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/!Extras",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/!Extras/Digitoxin's PC Game Preservation Project Extras (2026-11-05_RomVault).xml"
+   }
+  },
+  {
+   "file": "Digitoxin's PC Game Preservation Project README (2026-10-15_RomVault).dat",
+   "folder": "!README",
+   "header": {
+    "name": "Digitoxin's PC Game Preservation Project README",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin/lists/1/pc-floppy-and-cd-image-collections?sort=title",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Digitoxin's PC Game Preservation Project README",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/!README",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/!README/Digitoxin's PC Game Preservation Project README (2026-10-15_RomVault).dat"
+   }
+  },
+  {
+   "file": "Access Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Access Software PC CD-DVD Image Collection",
+   "header": {
+    "name": "Access Software PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Access Software PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Access Software PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Access Software PC CD-DVD Image Collection/Access Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Access Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Access Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Access Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Access Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Access Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Access Software PC Floppy Disk Image Collection/Access Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Acclaim Entertainment PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Acclaim Entertainment PC Image Collection",
+   "header": {
+    "name": "Acclaim Entertainment PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Acclaim Entertainment PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Acclaim Entertainment PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Acclaim Entertainment PC Image Collection/Acclaim Entertainment PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Accolade PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Accolade PC CD Image Collection",
+   "header": {
+    "name": "Accolade PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Accolade PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Accolade PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Accolade PC CD Image Collection/Accolade PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Accolade PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Accolade PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Accolade PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Accolade PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Accolade PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Accolade PC Floppy Disk Image Collection/Accolade PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Activision PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Activision PC CD-DVD Image Collection",
+   "header": {
+    "name": "Activision PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Activision PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Activision PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Activision PC CD-DVD Image Collection/Activision PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Activision PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Activision PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Activision PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Activision PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Activision PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Activision PC Floppy Disk Image Collection/Activision PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Apogee - 3D Realms PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Apogee - 3D Realms PC CD-DVD Image Collection",
+   "header": {
+    "name": "Apogee - 3D Realms PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Apogee - 3D Realms PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Apogee - 3D Realms PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Apogee - 3D Realms PC CD-DVD Image Collection/Apogee - 3D Realms PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Apogee Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Apogee Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Apogee Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Apogee Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Apogee Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Apogee Software PC Floppy Disk Image Collection/Apogee Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Atarisoft PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Atarisoft PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Atarisoft PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Atarisoft PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Atarisoft PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Atarisoft PC Floppy Disk Image Collection/Atarisoft PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Berkeley Systems - Jellyvision Games PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Berkeley Systems - Jellyvision Games PC CD Image Collection",
+   "header": {
+    "name": "Berkeley Systems - Jellyvision Games PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Berkeley Systems - Jellyvision Games PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Berkeley Systems - Jellyvision Games PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Berkeley Systems - Jellyvision Games PC CD Image Collection/Berkeley Systems - Jellyvision Games PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Bethesda Softworks PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Bethesda Softworks PC Image Collection",
+   "header": {
+    "name": "Bethesda Softworks PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Bethesda Softworks PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Bethesda Softworks PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Bethesda Softworks PC Image Collection/Bethesda Softworks PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Digitoxin - BioWare PC CD-DVD Image Collection (2026-11-05_RomVault).xml",
+   "folder": "BioWare PC CD-DVD Image Collection",
+   "header": {
+    "name": "Digitoxin - BioWare PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-11-05",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - BioWare PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/BioWare PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/BioWare PC CD-DVD Image Collection/Digitoxin - BioWare PC CD-DVD Image Collection (2026-11-05_RomVault).xml"
+   }
+  },
+  {
+   "file": "Brøderbund Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Brøderbund Software PC CD-DVD Image Collection",
+   "header": {
+    "name": "Brøderbund Software PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Brøderbund Software PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Brøderbund Software PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Brøderbund Software PC CD-DVD Image Collection/Brøderbund Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Brøderbund Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Brøderbund Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Brøderbund Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Brøderbund Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Brøderbund Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Brøderbund Software PC Floppy Disk Image Collection/Brøderbund Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Bullfrog Productions PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Bullfrog Productions PC Image Collection",
+   "header": {
+    "name": "Bullfrog Productions PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Bullfrog Productions PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Bullfrog Productions PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Bullfrog Productions PC Image Collection/Bullfrog Productions PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Capstone Software PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Capstone Software PC Image Collection",
+   "header": {
+    "name": "Capstone Software PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Capstone Software PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Capstone Software PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Capstone Software PC Image Collection/Capstone Software PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Cinemaware PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Cinemaware PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Cinemaware PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Cinemaware PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Cinemaware PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Cinemaware PC Floppy Disk Image Collection/Cinemaware PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Coktel Vision PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Coktel Vision PC CD Image Collection",
+   "header": {
+    "name": "Coktel Vision PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Coktel Vision PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Coktel Vision PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Coktel Vision PC CD Image Collection/Coktel Vision PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Coktel Vision PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Coktel Vision PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Coktel Vision PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Coktel Vision PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Coktel Vision PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Coktel Vision PC Floppy Disk Image Collection/Coktel Vision PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Data East PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Data East PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Data East PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Data East PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Data East PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Data East PC Floppy Disk Image Collection/Data East PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Domark Software PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Domark Software PC Image Collection",
+   "header": {
+    "name": "Domark Software PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Domark Software PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Domark Software PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Domark Software PC Image Collection/Domark Software PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection",
+   "header": {
+    "name": "DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection/DreamCatcher Interactive - The Adventure Company PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Dynamix PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Dynamix PC CD Image Collection",
+   "header": {
+    "name": "Dynamix PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Dynamix PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Dynamix PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Dynamix PC CD Image Collection/Dynamix PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Dynamix PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Dynamix PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Dynamix PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Dynamix PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Dynamix PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Dynamix PC Floppy Disk Image Collection/Dynamix PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Eidos Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Eidos Interactive PC CD-DVD Image Collection",
+   "header": {
+    "name": "Eidos Interactive PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Eidos Interactive PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Eidos Interactive PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Eidos Interactive PC CD-DVD Image Collection/Eidos Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Electronic Arts - Sports PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Electronic Arts - Sports PC CD-DVD Image Collection",
+   "header": {
+    "name": "Electronic Arts - Sports PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Electronic Arts - Sports PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts - Sports PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts - Sports PC CD-DVD Image Collection/Electronic Arts - Sports PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Electronic Arts PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Electronic Arts PC CD-DVD Image Collection",
+   "header": {
+    "name": "Electronic Arts PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Electronic Arts PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts PC CD-DVD Image Collection/Electronic Arts PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Electronic Arts PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Electronic Arts PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Electronic Arts PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Electronic Arts PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Electronic Arts PC Floppy Disk Image Collection/Electronic Arts PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Epic Games PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Epic Games PC CD-DVD Image Collection",
+   "header": {
+    "name": "Epic Games PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Epic Games PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Epic Games PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Epic Games PC CD-DVD Image Collection/Epic Games PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Epic MegaGames PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Epic MegaGames PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Epic MegaGames PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Epic MegaGames PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Epic MegaGames PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Epic MegaGames PC Floppy Disk Image Collection/Epic MegaGames PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Epyx PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Epyx PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Epyx PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Epyx PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Epyx PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Epyx PC Floppy Disk Image Collection/Epyx PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "GT Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "GT Interactive PC CD-DVD Image Collection",
+   "header": {
+    "name": "GT Interactive PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - GT Interactive PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/GT Interactive PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/GT Interactive PC CD-DVD Image Collection/GT Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "GameTek PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "GameTek PC CD Image Collection",
+   "header": {
+    "name": "GameTek PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - GameTek PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/GameTek PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/GameTek PC CD Image Collection/GameTek PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "GameTek PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "GameTek PC Floppy Disk Image Collection",
+   "header": {
+    "name": "GameTek PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - GameTek PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/GameTek PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/GameTek PC Floppy Disk Image Collection/GameTek PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Her Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Her Interactive PC CD-DVD Image Collection",
+   "header": {
+    "name": "Her Interactive PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Her Interactive PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Her Interactive PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Her Interactive PC CD-DVD Image Collection/Her Interactive PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Hi-Tech Expressions PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Hi-Tech Expressions PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Hi-Tech Expressions PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Hi-Tech Expressions PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Hi-Tech Expressions PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Hi-Tech Expressions PC Floppy Disk Image Collection/Hi-Tech Expressions PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Humongous Entertainment PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Humongous Entertainment PC Image Collection",
+   "header": {
+    "name": "Humongous Entertainment PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Humongous Entertainment PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Humongous Entertainment PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Humongous Entertainment PC Image Collection/Humongous Entertainment PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "IBM PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "IBM PC Floppy Disk Image Collection",
+   "header": {
+    "name": "IBM PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - IBM PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/IBM PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/IBM PC Floppy Disk Image Collection/IBM PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Impressions Games PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Impressions Games PC CD Image Collection",
+   "header": {
+    "name": "Impressions Games PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Impressions Games PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Impressions Games PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Impressions Games PC CD Image Collection/Impressions Games PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Impressions Games PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Impressions Games PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Impressions Games PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Impressions Games PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Impressions Games PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Impressions Games PC Floppy Disk Image Collection/Impressions Games PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Infocom PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Infocom PC Image Collection",
+   "header": {
+    "name": "Infocom PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Infocom PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Infocom PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Infocom PC Image Collection/Infocom PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Infogrames PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Infogrames PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Infogrames PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Infogrames PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Infogrames PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Infogrames PC Floppy Disk Image Collection/Infogrames PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Interplay PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Interplay PC CD-DVD Image Collection",
+   "header": {
+    "name": "Interplay PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Interplay PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Interplay PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Interplay PC CD-DVD Image Collection/Interplay PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Interplay PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Interplay PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Interplay PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Interplay PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Interplay PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Interplay PC Floppy Disk Image Collection/Interplay PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Konami PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Konami PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Konami PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Konami PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Konami PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Konami PC Floppy Disk Image Collection/Konami PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Legend Entertainment PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Legend Entertainment PC Image Collection",
+   "header": {
+    "name": "Legend Entertainment PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Legend Entertainment PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Legend Entertainment PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Legend Entertainment PC Image Collection/Legend Entertainment PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "LucasArts International PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "LucasArts International PC CD Image Collection",
+   "header": {
+    "name": "LucasArts International PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - LucasArts International PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts International PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts International PC CD Image Collection/LucasArts International PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "LucasArts PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "LucasArts PC CD-DVD Image Collection",
+   "header": {
+    "name": "LucasArts PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - LucasArts PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts PC CD-DVD Image Collection/LucasArts PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "LucasArts PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "LucasArts PC Floppy Disk Image Collection",
+   "header": {
+    "name": "LucasArts PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - LucasArts PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/LucasArts PC Floppy Disk Image Collection/LucasArts PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "MECC PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "MECC PC Image Collection",
+   "header": {
+    "name": "MECC PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - MECC PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/MECC PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/MECC PC Image Collection/MECC PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Maxis PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Maxis PC CD-DVD Image Collection",
+   "header": {
+    "name": "Maxis PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Maxis PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Maxis PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Maxis PC CD-DVD Image Collection/Maxis PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Maxis PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Maxis PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Maxis PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Maxis PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Maxis PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Maxis PC Floppy Disk Image Collection/Maxis PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "MicroProse Software PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "MicroProse Software PC CD Image Collection",
+   "header": {
+    "name": "MicroProse Software PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - MicroProse Software PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/MicroProse Software PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/MicroProse Software PC CD Image Collection/MicroProse Software PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "MicroProse Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "MicroProse Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "MicroProse Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - MicroProse Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/MicroProse Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/MicroProse Software PC Floppy Disk Image Collection/MicroProse Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Microsoft Applications PC Floppy Disk Image Collection (2026-11-15_RomVault).xml",
+   "folder": "Microsoft Applications PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Microsoft Applications PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-11-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Microsoft Applications PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Applications PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Applications PC Floppy Disk Image Collection/Microsoft Applications PC Floppy Disk Image Collection (2026-11-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Digitoxin - Microsoft Games PC CD-DVD Image Collection (2026-11-05_RomVault).xml",
+   "folder": "Microsoft Games PC CD-DVD Image Collection",
+   "header": {
+    "name": "Digitoxin - Microsoft Games PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-11-05",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Microsoft Games PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Games PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Games PC CD-DVD Image Collection/Digitoxin - Microsoft Games PC CD-DVD Image Collection (2026-11-05_RomVault).xml"
+   }
+  },
+  {
+   "file": "Microsoft Games PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Microsoft Games PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Microsoft Games PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Microsoft Games PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Games PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Microsoft Games PC Floppy Disk Image Collection/Microsoft Games PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Mindscape PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Mindscape PC CD Image Collection",
+   "header": {
+    "name": "Mindscape PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Mindscape PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Mindscape PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Mindscape PC CD Image Collection/Mindscape PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Mindscape PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Mindscape PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Mindscape PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Mindscape PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Mindscape PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Mindscape PC Floppy Disk Image Collection/Mindscape PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Monolith Productions PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Monolith Productions PC CD-DVD Image Collection",
+   "header": {
+    "name": "Monolith Productions PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Monolith Productions PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Monolith Productions PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Monolith Productions PC CD-DVD Image Collection/Monolith Productions PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "New World Computing - The 3DO Company PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "New World Computing - The 3DO Company PC CD Image Collection",
+   "header": {
+    "name": "New World Computing - The 3DO Company PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - New World Computing - The 3DO Company PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/New World Computing - The 3DO Company PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/New World Computing - The 3DO Company PC CD Image Collection/New World Computing - The 3DO Company PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "New World Computing PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "New World Computing PC Floppy Disk Image Collection",
+   "header": {
+    "name": "New World Computing PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - New World Computing PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/New World Computing PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/New World Computing PC Floppy Disk Image Collection/New World Computing PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "NovaLogic PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "NovaLogic PC Image Collection",
+   "header": {
+    "name": "NovaLogic PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - NovaLogic PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/NovaLogic PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/NovaLogic PC Image Collection/NovaLogic PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "ORIGIN Systems PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "ORIGIN Systems PC CD-DVD Image Collection",
+   "header": {
+    "name": "ORIGIN Systems PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - ORIGIN Systems PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/ORIGIN Systems PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/ORIGIN Systems PC CD-DVD Image Collection/ORIGIN Systems PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "ORIGIN Systems PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "ORIGIN Systems PC Floppy Disk Image Collection",
+   "header": {
+    "name": "ORIGIN Systems PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - ORIGIN Systems PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/ORIGIN Systems PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/ORIGIN Systems PC Floppy Disk Image Collection/ORIGIN Systems PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Ocean Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Ocean Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Ocean Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Ocean Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Ocean Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Ocean Software PC Floppy Disk Image Collection/Ocean Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Papyrus Design Group PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Papyrus Design Group PC Image Collection",
+   "header": {
+    "name": "Papyrus Design Group PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Papyrus Design Group PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Papyrus Design Group PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Papyrus Design Group PC Image Collection/Papyrus Design Group PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Psygnosis PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Psygnosis PC CD Image Collection",
+   "header": {
+    "name": "Psygnosis PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Psygnosis PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Psygnosis PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Psygnosis PC CD Image Collection/Psygnosis PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Psygnosis PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Psygnosis PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Psygnosis PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Psygnosis PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Psygnosis PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Psygnosis PC Floppy Disk Image Collection/Psygnosis PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Digitoxin - Raven Software PC Image Collection (2026-11-05_RomVault).xml",
+   "folder": "Raven Software PC Image Collection",
+   "header": {
+    "name": "Digitoxin - Raven Software PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-11-05",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Raven Software PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Raven Software PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Raven Software PC Image Collection/Digitoxin - Raven Software PC Image Collection (2026-11-05_RomVault).xml"
+   }
+  },
+  {
+   "file": "Sega Corporation PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Sega Corporation PC CD-DVD Image Collection",
+   "header": {
+    "name": "Sega Corporation PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Sega Corporation PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Sega Corporation PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Sega Corporation PC CD-DVD Image Collection/Sega Corporation PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Sega Corporation PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Sega Corporation PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Sega Corporation PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Sega Corporation PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Sega Corporation PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Sega Corporation PC Floppy Disk Image Collection/Sega Corporation PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "ShareData PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "ShareData PC Floppy Disk Image Collection",
+   "header": {
+    "name": "ShareData PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - ShareData PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/ShareData PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/ShareData PC Floppy Disk Image Collection/ShareData PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Sierra On-Line PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Sierra On-Line PC CD-DVD Image Collection",
+   "header": {
+    "name": "Sierra On-Line PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Sierra On-Line PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Sierra On-Line PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Sierra On-Line PC CD-DVD Image Collection/Sierra On-Line PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Sierra On-Line PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Sierra On-Line PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Sierra On-Line PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Sierra On-Line PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Sierra On-Line PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Sierra On-Line PC Floppy Disk Image Collection/Sierra On-Line PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Sir-Tech Software PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Sir-Tech Software PC Image Collection",
+   "header": {
+    "name": "Sir-Tech Software PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Sir-Tech Software PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Sir-Tech Software PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Sir-Tech Software PC Image Collection/Sir-Tech Software PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Spectrum Holobyte PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Spectrum Holobyte PC Image Collection",
+   "header": {
+    "name": "Spectrum Holobyte PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Spectrum Holobyte PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Spectrum Holobyte PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Spectrum Holobyte PC Image Collection/Spectrum Holobyte PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Spinnaker Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Spinnaker Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Spinnaker Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Spinnaker Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Spinnaker Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Spinnaker Software PC Floppy Disk Image Collection/Spinnaker Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Strategic Simulations (SSI) PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Strategic Simulations (SSI) PC CD Image Collection",
+   "header": {
+    "name": "Strategic Simulations (SSI) PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Strategic Simulations (SSI) PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Strategic Simulations (SSI) PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Strategic Simulations (SSI) PC CD Image Collection/Strategic Simulations (SSI) PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Strategic Simulations (SSI) PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Strategic Simulations (SSI) PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Strategic Simulations (SSI) PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Strategic Simulations (SSI) PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Strategic Simulations (SSI) PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Strategic Simulations (SSI) PC Floppy Disk Image Collection/Strategic Simulations (SSI) PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Taito Corporation PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Taito Corporation PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Taito Corporation PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Taito Corporation PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Taito Corporation PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Taito Corporation PC Floppy Disk Image Collection/Taito Corporation PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "The Software Toolworks PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "The Software Toolworks PC Image Collection",
+   "header": {
+    "name": "The Software Toolworks PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - The Software Toolworks PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/The Software Toolworks PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/The Software Toolworks PC Image Collection/The Software Toolworks PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Three-Sixty Pacific PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Three-Sixty Pacific PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Three-Sixty Pacific PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Three-Sixty Pacific PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Three-Sixty Pacific PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Three-Sixty Pacific PC Floppy Disk Image Collection/Three-Sixty Pacific PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Tsunami Media PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Tsunami Media PC Image Collection",
+   "header": {
+    "name": "Tsunami Media PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Tsunami Media PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Tsunami Media PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Tsunami Media PC Image Collection/Tsunami Media PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "U.S. Gold PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "U.S. Gold PC Floppy Disk Image Collection",
+   "header": {
+    "name": "U.S. Gold PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - U.S. Gold PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/U.S. Gold PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/U.S. Gold PC Floppy Disk Image Collection/U.S. Gold PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Various PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Various PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Various PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Various PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Various PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Various PC Floppy Disk Image Collection/Various PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Virgin Games - Mastertronic PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Virgin Games - Mastertronic PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Virgin Games - Mastertronic PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Virgin Games - Mastertronic PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Virgin Games - Mastertronic PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Virgin Games - Mastertronic PC Floppy Disk Image Collection/Virgin Games - Mastertronic PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Virgin Games PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Virgin Games PC CD Image Collection",
+   "header": {
+    "name": "Virgin Games PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Virgin Games PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Virgin Games PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Virgin Games PC CD Image Collection/Virgin Games PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Walt Disney Computer Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Walt Disney Computer Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Walt Disney Computer Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Walt Disney Computer Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Walt Disney Computer Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Walt Disney Computer Software PC Floppy Disk Image Collection/Walt Disney Computer Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Westwood Studios PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Westwood Studios PC CD Image Collection",
+   "header": {
+    "name": "Westwood Studios PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Westwood Studios PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Westwood Studios PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Westwood Studios PC CD Image Collection/Westwood Studios PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "Westwood Studios PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "Westwood Studios PC Floppy Disk Image Collection",
+   "header": {
+    "name": "Westwood Studios PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - Westwood Studios PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/Westwood Studios PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/Westwood Studios PC Floppy Disk Image Collection/Westwood Studios PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "id Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "id Software PC CD-DVD Image Collection",
+   "header": {
+    "name": "id Software PC CD-DVD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - id Software PC CD-DVD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/id Software PC CD-DVD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/id Software PC CD-DVD Image Collection/id Software PC CD-DVD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "id Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml",
+   "folder": "id Software PC Floppy Disk Image Collection",
+   "header": {
+    "name": "id Software PC Floppy Disk Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - id Software PC Floppy Disk Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/id Software PC Floppy Disk Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/id Software PC Floppy Disk Image Collection/id Software PC Floppy Disk Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "id Software Third Party Levels & Add-ons PC CD Image Collection (2026-10-15_RomVault).xml",
+   "folder": "id Software Third Party Levels & Add-ons PC CD Image Collection",
+   "header": {
+    "name": "id Software Third Party Levels & Add-ons PC CD Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - id Software Third Party Levels & Add-ons PC CD Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/id Software Third Party Levels & Add-ons PC CD Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/id Software Third Party Levels & Add-ons PC CD Image Collection/id Software Third Party Levels & Add-ons PC CD Image Collection (2026-10-15_RomVault).xml"
+   }
+  },
+  {
+   "file": "subLOGIC PC Image Collection (2026-10-15_RomVault).xml",
+   "folder": "subLOGIC PC Image Collection",
+   "header": {
+    "name": "subLOGIC PC Image Collection",
+    "description": "",
+    "category": "PC",
+    "version": "",
+    "date": "2026-10-15",
+    "author": "Digitoxin (dat by Eggman)",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://archive.org/details/@digitoxin",
+    "comment": "Digitoxin's PC Game Preservation Project",
+    "romvault": ""
+   },
+   "name": "Digitoxin - subLOGIC PC Image Collection",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Digitoxin/subLOGIC PC Image Collection",
+    "target": "Computer/IBM/PC and Compatibles/Digitoxin/subLOGIC PC Image Collection/subLOGIC PC Image Collection (2026-10-15_RomVault).xml"
+   }
+  }
+ ]
+}

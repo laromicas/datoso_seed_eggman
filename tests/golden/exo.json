@@ -1,0 +1,595 @@
+{
+ "source": "exo",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Speleogenesis - 50 Years of Colossal Cave (2026-12-03_RomVault).xml",
+   "folder": "Speleogenesis - 50 Years of Colossal Cave",
+   "header": {
+    "name": "Speleogenesis - 50 Years of Colossal Cave",
+    "description": "",
+    "category": "Computer",
+    "version": "",
+    "date": "2026-12-03",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Speleogenesis - 50 Years of Colossal Cave",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/Speleogenesis - 50 Years of Colossal Cave",
+    "target": "Computer/exo/Speleogenesis - 50 Years of Colossal Cave/Speleogenesis - 50 Years of Colossal Cave (2026-12-03_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXo's Retro Learning Pack (2020-04-01_RomVault).dat",
+   "folder": "eXo's Retro Learning Pack",
+   "header": {
+    "name": "eXo's Retro Learning Pack",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "1.0",
+    "date": "2020-04-01",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXo's Retro Learning Pack",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXo's Retro Learning Pack",
+    "target": "Computer/exo/eXo's Retro Learning Pack/eXo's Retro Learning Pack (2020-04-01_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoAppleIIGS 1.0 (2022-10-31_RomVault).dat",
+   "folder": "eXoAppleIIGS",
+   "header": {
+    "name": "eXoAppleIIGS",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "1.0",
+    "date": "2022-10-31",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoAppleIIGS",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoAppleIIGS",
+    "target": "Computer/exo/eXoAppleIIGS/eXoAppleIIGS 1.0 (2022-10-31_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS 6.04 (2026-04-17_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS",
+   "header": {
+    "name": "eXoDOS",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2024-11-29",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "comment": "dat updated on 2026-04-17 to repack and preserve the infected Les Manley game, see github readme for more detail on the issue",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS",
+    "target": "Computer/exo/eXoDOS/eXoDOS/eXoDOS 6.04 (2026-04-17_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS v6 German Language Pack (2024-11-01_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS German Language Pack",
+   "header": {
+    "name": "eXoDOS German Language Pack",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2024-11-01",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS German Language Pack",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS German Language Pack",
+    "target": "Computer/exo/eXoDOS/eXoDOS German Language Pack/eXoDOS v6 German Language Pack (2024-11-01_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS 6.04 Linux Patch (2024-11-28_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS Linux Patch",
+   "header": {
+    "name": "eXoDOS Linux Patch",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2024-11-28",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS Linux Patch",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS Linux Patch",
+    "target": "Computer/exo/eXoDOS/eXoDOS Linux Patch/eXoDOS 6.04 Linux Patch (2024-11-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS 6.04 Media Add-On Pack (2024-11-28_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS Media Add-On Pack",
+   "header": {
+    "name": "eXoDOS Media Add-On Pack",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2024-11-28",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS Media Add-On Pack",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS Media Add-On Pack",
+    "target": "Computer/exo/eXoDOS/eXoDOS Media Add-On Pack/eXoDOS 6.04 Media Add-On Pack (2024-11-28_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS v6 Polish, Czech, & Slovak Language Pack (2024-12-19_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS Polish, Czech, & Slovak Language Pack",
+   "header": {
+    "name": "eXoDOS Polish, Czech, 's Slovak Language Pack",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2024-12-19",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS Polish, Czech, 's Slovak Language Pack",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS Polish, Czech, & Slovak Language Pack",
+    "target": "Computer/exo/eXoDOS/eXoDOS Polish, Czech, & Slovak Language Pack/eXoDOS v6 Polish, Czech, & Slovak Language Pack (2024-12-19_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDOS v6 Spanish Language Pack (2025-09-23_RomVault).dat",
+   "folder": "eXoDOS/eXoDOS Spanish Language Pack",
+   "header": {
+    "name": "eXoDOS Spanish Language Pack",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "6.04",
+    "date": "2025-09-23",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDOS Spanish Language Pack",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDOS/eXoDOS Spanish Language Pack",
+    "target": "Computer/exo/eXoDOS/eXoDOS Spanish Language Pack/eXoDOS v6 Spanish Language Pack (2025-09-23_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDREAMM 4.0 (2026-03-02_RomVault).dat",
+   "folder": "eXoDREAMM/eXoDREAMM",
+   "header": {
+    "name": "eXoDREAMM",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "4.0",
+    "date": "2026-03-02",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDREAMM",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDREAMM/eXoDREAMM",
+    "target": "Computer/exo/eXoDREAMM/eXoDREAMM/eXoDREAMM 4.0 (2026-03-02_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDREAMM 3.0.1 Linux Patch (2024-08-08_RomVault).dat",
+   "folder": "eXoDREAMM/eXoDREAMM Linux Patch",
+   "header": {
+    "name": "eXoDREAMM 3.0.1 Linux Patch",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "3.0.1",
+    "date": "2024-08-08",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDREAMM 3.0.1 Linux Patch",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDREAMM/eXoDREAMM Linux Patch",
+    "target": "Computer/exo/eXoDREAMM/eXoDREAMM Linux Patch/eXoDREAMM 3.0.1 Linux Patch (2024-08-08_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDemoScene 2.0 (2026-02-23_RomVault).dat",
+   "folder": "eXoDemoScene/eXoDemoScene",
+   "header": {
+    "name": "eXoDemoScene",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "2.0",
+    "date": "2026-02-23",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDemoScene",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDemoScene/eXoDemoScene",
+    "target": "Computer/exo/eXoDemoScene/eXoDemoScene/eXoDemoScene 2.0 (2026-02-23_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoDemoScene 1.1 LinuxPatch (2025-05-09_RomVault).dat",
+   "folder": "eXoDemoScene/eXoDemoScene Linux Patch",
+   "header": {
+    "name": "eXoDemoScene 1.1Linux Patch",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "1.1",
+    "date": "2025-05-09",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoDemoScene 1.1Linux Patch",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoDemoScene/eXoDemoScene Linux Patch",
+    "target": "Computer/exo/eXoDemoScene/eXoDemoScene Linux Patch/eXoDemoScene 1.1 LinuxPatch (2025-05-09_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoIF (2026-04-11_RomVault).dat",
+   "folder": "eXoIF",
+   "header": {
+    "name": "eXoIF",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "2.0",
+    "date": "2026-04-11",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoIF",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoIF",
+    "target": "Computer/exo/eXoIF/eXoIF (2026-04-11_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoPlugin DLL hotfix (2025-12-08) (2026-04-17_RomVault).dat",
+   "folder": "eXoPlugin DLL hotfix (2025-12-08)",
+   "header": {
+    "name": "eXoPlugin DLL hotfix (2025-12-08)",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "",
+    "date": "2025-12-01",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "comment": "Retrieved from the eXo github repo (https://github.com/exoscoriae/eXoDOS)  The eXoPlugin.dll gets updated to fix issues. This is beneficial for any eXoProjects, but especially 9x. Replace the version in your plugins folder (found in the same location you initially ran the setup file, in the main project folder). You'll know you are in the right place when you see a file with the same name.",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoPlugin DLL hotfix (2025-12-08)",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoPlugin DLL hotfix (2025-12-08)",
+    "target": "Computer/exo/eXoPlugin DLL hotfix (2025-12-08)/eXoPlugin DLL hotfix (2025-12-08) (2026-04-17_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoScummVM v2016.1.0 (2026-02-14_RomVault).dat",
+   "folder": "eXoScummVM",
+   "header": {
+    "name": "eXoScummVM",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "2016.1.0",
+    "date": "2026-02-14",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoScummVM",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoScummVM",
+    "target": "Computer/exo/eXoScummVM/eXoScummVM v2016.1.0 (2026-02-14_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoWin3x 2.0 (2025-02-14_RomVault).dat",
+   "folder": "eXoWin3x",
+   "header": {
+    "name": "eXoWin3x",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "2.0",
+    "date": "2021-02-14",
+    "author": "eXo (dat by Eggman)",
+    "homepage": "https://www.retro-exo.com/",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin3x",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin3x",
+    "target": "Computer/exo/eXoWin3x/eXoWin3x 2.0 (2025-02-14_RomVault).dat"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - Content (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/Content",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - Content",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - Content",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/Content",
+    "target": "Computer/exo/eXoWin9x/Content/eXoWin9x Vol. 1 - 1995-1997 - Content (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1995 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/eXoWin9x/1995",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1995",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1995",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1995",
+    "target": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1995/eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1995 (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1996 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/eXoWin9x/1996",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1996",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1996",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1996",
+    "target": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1996/eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1996 (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1997 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/eXoWin9x/1997",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1997",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1997",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1997",
+    "target": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1997/eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1997 (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1998 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/eXoWin9x/1998",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1998",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1998",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1998",
+    "target": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1998/eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1998 (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1999 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/eXoWin9x/1999",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1999",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1999",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1999",
+    "target": "Computer/exo/eXoWin9x/eXo/eXoWin9x/1999/eXoWin9x Vol. 1 - 1995-1997 - eXo - eXoWin9x - 1999 (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXo - util (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x/eXo/util",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - util",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXo - util",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x/eXo/util",
+    "target": "Computer/exo/eXoWin9x/eXo/util/eXoWin9x Vol. 1 - 1995-1997 - eXo - util (2026-11-25_RomVault).xml"
+   }
+  },
+  {
+   "file": "eXoWin9x Vol. 1 - 1995-1997 - eXoWin9x Vol. 1 - 1995-1997 (2026-11-25_RomVault).xml",
+   "folder": "eXoWin9x",
+   "header": {
+    "name": "eXoWin9x Vol. 1 - 1995-1997 - eXoWin9x Vol. 1 - 1995-1997",
+    "description": "Mixed (Archive as File)",
+    "category": "Computer",
+    "version": "Vol. 1: 1995-1997",
+    "date": "2026-11-25",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "https://www.retro-exo.com/",
+    "comment": "",
+    "romvault": "",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "eXoWin9x Vol. 1 - 1995-1997 - eXoWin9x Vol. 1 - 1995-1997",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/exo/eXoWin9x",
+    "target": "Computer/exo/eXoWin9x/eXoWin9x Vol. 1 - 1995-1997 - eXoWin9x Vol. 1 - 1995-1997 (2026-11-25_RomVault).xml"
+   }
+  }
+ ]
+}

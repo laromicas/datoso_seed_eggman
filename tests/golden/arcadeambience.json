@@ -1,0 +1,53 @@
+{
+ "source": "arcadeambience",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Arcade Ambience Project (2024-11-10_RomVault).dat",
+   "header": {
+    "name": "Arcade Ambience Project",
+    "date": "2024-11-10",
+    "author": "Andy Hofle (dat by Eggman)",
+    "url": "http://arcade.hofle.com/",
+    "clrmamepro": "",
+    "romvault": "",
+    "clrmamepro.forcepacking": "unzip",
+    "romvault.forcepacking": "fileonly"
+   },
+   "name": "Arcade Ambience Project",
+   "seed": "eggman",
+   "expected": {
+    "path": "Other/Audio/Ambience",
+    "target": "Other/Audio/Ambience/Arcade Ambience Project (2024-11-10_RomVault).dat"
+   }
+  }
+ ]
+}

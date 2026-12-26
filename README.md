@@ -21,9 +21,13 @@ The GitHub release assets of:
 Fetching is incremental: assets already in the seed's `backup/` folder are not downloaded again (delete it to force a
 full download). GitHub limits unauthenticated API calls to 60 per hour.
 
-`--process` currently organizes the **TeknoParrot**, **Fruit Machines (The Private Collection)**, **Linux Loader** and
-**Sega ALL.Net** DATs (into
-`Arcade/TeknoParrot/…`, `Arcade/Sega/Lindbergh/LinuxLoader/…`); the other collections are downloaded but not processed yet.
+Pick the collections with `-do/--download` (config `EGGMAN.download`). The default is
+`teknoparrot,fruitmachines,linuxloader,segaalldotnet`. The others are `arcadeambience`, `bluemaxima`, `c64ultimatetape`,
+`digitoxin`, `eggmans-arcade-repository`, `exo`, `goodtools`, `hvsc`, `ipodclickwheel`, `laserdisc`, `pcsx2x6`,
+`pinballpc`, `projectegg`, `rpgmaker`, `sharpx68000`, `touhou` and `vic20ultimatetape`; `all` takes everything.
+A collection that is not chosen is not downloaded or processed; its old DATs stay.
+
+If you already have these DATs in your DatRoot, run `datoso import` first, so that new versions replace the old ones.
 
 The text files of the releases can go to a folder of yours after each fetch:
 `datoso config --set EGGMAN.ExportExtras /my/folder --yes`.
@@ -41,6 +45,8 @@ pip install "datoso[eggman]"   # same, through datoso's extras (also in "datoso[
 
 ```bash
 datoso eggman --fetch --process   # or -f -p
+datoso eggman -f -p -do exo,touhou   # these collections, for this run
+datoso config --set EGGMAN.download teknoparrot,exo   # always
 datoso eggman -h                  # every option
 ```
 

@@ -1,0 +1,122 @@
+{
+ "source": "pinballpc",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Pinball PC Games Collection - GOG (2026-06-26_RomVault).xml",
+   "folder": "GOG",
+   "header": {
+    "name": "Pinball PC Games Collection - GOG",
+    "description": "",
+    "category": "Arcade",
+    "version": "",
+    "date": "2026-06-26",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Pinball PC Games Collection - GOG",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Pinball/GOG",
+    "target": "Computer/IBM/PC and Compatibles/Pinball/GOG/Pinball PC Games Collection - GOG (2026-06-26_RomVault).xml"
+   }
+  },
+  {
+   "file": "Pinball PC Games Collection - Non-Scene (2026-06-26_RomVault).xml",
+   "folder": "Non-Scene",
+   "header": {
+    "name": "Pinball PC Games Collection - Non-Scene",
+    "description": "",
+    "category": "Arcade",
+    "version": "",
+    "date": "2026-06-26",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Pinball PC Games Collection - Non-Scene",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Pinball/Non-Scene",
+    "target": "Computer/IBM/PC and Compatibles/Pinball/Non-Scene/Pinball PC Games Collection - Non-Scene (2026-06-26_RomVault).xml"
+   }
+  },
+  {
+   "file": "Pinball PC Games Collection - Redump (2026-06-26_RomVault).xml",
+   "folder": "Redump",
+   "header": {
+    "name": "Pinball PC Games Collection - Redump",
+    "description": "",
+    "category": "Arcade",
+    "version": "",
+    "date": "2026-06-26",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Pinball PC Games Collection - Redump",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Pinball/Redump",
+    "target": "Computer/IBM/PC and Compatibles/Pinball/Redump/Pinball PC Games Collection - Redump (2026-06-26_RomVault).xml"
+   }
+  },
+  {
+   "file": "Pinball PC Games Collection - Scene (2026-06-26_RomVault).xml",
+   "folder": "Scene",
+   "header": {
+    "name": "Pinball PC Games Collection - Scene",
+    "description": "",
+    "category": "Arcade",
+    "version": "",
+    "date": "2026-06-26",
+    "author": "Eggman",
+    "url": "https://github.com/Eggmansworld/Datfiles",
+    "homepage": "",
+    "comment": "",
+    "romvault": ""
+   },
+   "name": "Pinball PC Games Collection - Scene",
+   "seed": "eggman",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Pinball/Scene",
+    "target": "Computer/IBM/PC and Compatibles/Pinball/Scene/Pinball PC Games Collection - Scene (2026-06-26_RomVault).xml"
+   }
+  }
+ ]
+}
