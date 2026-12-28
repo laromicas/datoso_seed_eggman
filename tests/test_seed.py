@@ -14,7 +14,8 @@ from datoso_seed_eggman.seed import COLLECTIONS, DEFAULT, SEED, fruit_root
 
 TESTS = Path(__file__).parent
 FETCH = TESTS / 'fixtures' / 'fetch'
-WITH_SEGA = f'{DEFAULT},segaalldotnet'
+THREE = 'teknoparrot,fruitmachines,linuxloader'
+WITH_SEGA = f'{THREE},segaalldotnet'
 
 
 def test_definition():
@@ -42,8 +43,9 @@ def test_run(tmp_path):
 
 
 def test_the_abandoned_collection_is_not_in_the_default(tmp_path):
+    assert set(COLLECTIONS) - set(DEFAULT.split(',')) == {'segaalldotnet'}
     run = run_offline(SEED, FETCH, tmp_path)
-    assert run.placed
+    assert {path.split('/')[1] for path in run.placed} >= {'Eggman Arcade Repository', 'Fruit', 'TeknoParrot'}
     assert not [path for path in (*run.placed, *run.downloaded) if 'ALL.Net' in path]
 
 
@@ -62,7 +64,7 @@ def site(tmp_path):
     file = tmp_path / 'site/responses.json'
     data = json.loads(file.read_text())
 
-    def run(download=DEFAULT):
+    def run(download=THREE):
         file.write_text(json.dumps(data))
         return run_offline(SEED, tmp_path / 'site', tmp_path, {('EGGMAN', 'download'): download})
     return data['responses'], run
@@ -141,7 +143,7 @@ def of_touhou(run):
 def test_only_the_chosen_collections(touhou):
     """The others are not downloaded; what was downloaded before stays, is not processed and is not missing."""
     first = touhou()
-    assert {path.split('/')[0] for path in first.downloaded} - {'extras'} == set(DEFAULT.split(','))
+    assert {path.split('/')[0] for path in first.downloaded} - {'extras'} == set(THREE.split(','))
     second = touhou('touhou, other')
     assert (second.fetched.result, of_touhou(second)) == ('ok', TOUHOU)
     assert set(second.placed) > set(first.placed)
